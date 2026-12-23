@@ -1,0 +1,27 @@
+id: pizza_screw
+name: 빙하와 돌아오는 음의 악절
+kind: normal
+tell: 빙하를 깨고 눈덩이와 눈보라에 숨으세요
+cue: {shape: pizza, marks: 3, accent: '#e8ae24', emblem: pizza-four, motion: orbit, family: warden, weight: 1.25, beatGap: 0.105, rays: 6}
+rest: 420
+directionCycle: [6, 7, 6, 7]
+
+events:
+  - {at: 1200, note: black, travel: 1058, count: 5, style: brake, routeDirections: 5}
+  - {at: 1600, hazard: pizza, duration: 11000, slices: 3, angularSpeed: 0.37, angularHalfWidth: 0.46, direction: -1}
+  - {at: 2700, note: black, travel: 1150, count: 5, style: return, routeDirections: 5}
+  - {at: 3000, note: iceGold, travel: 850, count: 3, hazardAt: 1600, gapIndex: 0, routeDirections: 3}
+  - {at: 4000, note: iceGold, travel: 850, count: 3, hazardAt: 1600, gapIndex: 0, routeDirections: 3}
+  - {at: 4700, note: black, travel: 966, count: 5, style: curve, curve: -0.28, routeDirections: 5}
+  - {at: 5400, note: iceGold, travel: 850, count: 3, hazardAt: 1600, gapIndex: 1, routeDirections: 3}
+  - {at: 6400, note: black, travel: 1058, count: 5, style: brake, routeDirections: 5}
+  - {at: 7150, note: glide, travel: 966, count: 2, orbitDuration: 600, orbitSpeed: 0.72, routeDirections: 2}
+  - {at: 8500, note: iceGold, travel: 850, count: 3, hazardAt: 1600, gapIndex: 0, routeDirections: 3, frostRecovery: true}
+  - {at: 8950, note: gold, travel: 1150, count: 7, offset: -0.5, target: invite, optional: true}
+  - {at: 9700, note: black, travel: 1334, count: 6, style: boomerang, curve: 0.28}
+  - {at: 9700, hazard: veil, duration: 2800, reverseAt: 1550, reverseTell: 300, reversePause: 140, reverseSpeedScale: 1.12, angularSpeed: 0.99, direction: 1, anchorOffset: -0.68}
+  - {at: 10400, note: gold, travel: 1150, count: 7, optional: true}
+  - {at: 11100, note: pairBlack, travel: 966, count: 2, style: split, curve: 0, spread: 0.2, spokeCount: 4, authoredOffset: 0}
+  - {at: 12450, note: gold, travel: 1150, count: 7}
+  - {at: 13250, hazard: area}
+  - {at: 14200, note: black, travel: 950, count: 6, castWith: area}

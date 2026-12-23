@@ -1,0 +1,40 @@
+# 나무 손잡이는 본체와 별도 회전체로 만든다.
+size: 0.235
+instances:
+  - {at: [0, -0.22, 0]}
+motion: {strikePeriodMs: 35, strikeDecayMs: 120, impact: 1.18, twist: 0.14}
+body:
+  - shape: lathe
+    segments: 10
+    profile:
+      - [0.05, 0.58]
+      - [0.22, 0.55]
+      - [0.30, 0.28]
+      - [0.38, -0.22]
+      - [0.63, -0.75]
+      - [0.66, -0.84]
+      - [0.57, -0.84]
+      - [0.31, -0.25]
+      - [0.19, 0.31]
+      - [0.03, 0.42]
+    bands: [metal, metal, metal, metal, lip, lip, inside, inside, inside]
+  - shape: lathe
+    segments: 8
+    profile: [[0, 1.46], [0.075, 1.42], [0.10, 1.30], [0.08, 0.56]]
+    material: wood
+  - {use: bow, at: [0, 0.78, 0], scale: 1.45}
+clapper:
+  - {shape: lathe, segments: 6, profile: [[0.025, 0.35], [0.025, -0.80]], material: stem}
+  - {shape: sphere, radius: 0.12, at: [0, -0.83, 0], segments: 8, rings: 5, material: clapper}
+trim:
+  - {shape: star, radius: 0.095, at: [0, -0.26, 0.53], material: star}
+palette:
+  metal: [223, 66, 67]
+  lip: [239, 185, 69]
+  inside: [94, 35, 39]
+  clapper: [241, 192, 77]
+  stem: [164, 126, 58]
+  loop: [234, 177, 68]
+  wood: [143, 82, 46]
+  ribbon: [41, 144, 95]
+  ribbonDark: [24, 100, 65]

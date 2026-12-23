@@ -1,0 +1,13 @@
+id: ribbon_reply
+name: 리본의 짧은 답
+kind: normal
+tell: 두 번 공명하고 고리를 넘은 뒤 다시 공명하세요
+cue: {shape: ratchet, marks: 3, accent: '#e8ae24'}
+rest: 2150
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 2040, note: gold, travel: 1300, count: 4, offset: 0.52, style: brake, target: invite}
+  - {at: 2390, note: gold, travel: 650, count: 4, offset: 0.52, target: invite}
+  - {at: 3350, hazard: ring}
+  - {at: 4150, note: gold, travel: 1000, count: 4, offset: 0.52, target: invite}

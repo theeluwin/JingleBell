@@ -1,0 +1,22 @@
+id: rush
+name: 서두르는 짧은 악절
+kind: normal
+tell: 연사 한 묶음마다 황금 음표를 받으세요
+cue: {shape: burst, marks: 3, accent: '#e8ae24', emblem: alternating, motion: alternate, rays: 4}
+rest: 450
+directionCycle: [4, 5, 4, 5]
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 1800, note: burst, travel: 760, count: 5}
+  - {at: 2060, note: burst, travel: 760, count: 4}
+  - {at: 2320, note: burst, travel: 760, count: 5}
+  - {at: 2900, note: gold, travel: 1150, count: 4}
+  - {at: 3550, note: black, travel: 1050, count: 5}
+  - {at: 4150, note: burst, travel: 760, count: 4}
+  - {at: 4410, note: burst, travel: 760, count: 5}
+  - {at: 4670, note: burst, travel: 760, count: 4}
+  - {at: 5250, note: gold, travel: 1150, count: 5, offset: -0.5, target: invite}
+  - {at: 5900, note: black, travel: 1050, count: 4}
+  - {at: 6550, note: gold, travel: 1150, count: 5}
+  - {at: 7100, note: black, travel: 1050, count: 4}

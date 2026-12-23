@@ -1,0 +1,9 @@
+id: pizza
+name: 회전하는 빙하 조각
+kind: pizza
+tell: 황금 음표로 빙하를 깨고 틈을 따라가세요
+cue: {shape: pizza, marks: 4, accent: '#d83e38'}
+slices: 4
+angularSpeed: 0.35
+duration: 14000
+rest: 500

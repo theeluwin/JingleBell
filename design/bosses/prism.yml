@@ -1,0 +1,46 @@
+id: prism
+name: 한밤의 큰종
+description: 눈보라에 숨고 음파의 끝을 지나세요
+bellType: grand
+target: 160
+breakThreshold: 3
+breakMultiplier: 1.9
+
+phases:
+  - {mode: mix, opener: split, pool: [split, iris, brass_return]}
+  - {mode: mix, opener: brass_horizon, pool: [brass_horizon, brass_surge, ratchet, refraction, convergence]}
+
+accent: '#cb9662'
+difficulty: 3
+restFactor: 1
+decay: 3.7
+decayPressure: 0.8
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: true
+specials:
+- area
+specialCycle: []
+specialEvery: 0
+policy:
+  signatures:
+  - area
+  - arc
+  separateArcsInPhase: 1
+cards:
+- 눈보라가 치면 ↓를 눌러 숨으세요
+- 음파는 붉은 빗금 밖으로 피하세요
+illustration: prism
+timing:
+  area:
+  - 1050
+  - 400
+practice:
+- split
+- iris
+- ratchet
+- refraction
+- convergence
+- brass_return
+- brass_horizon
+- brass_surge

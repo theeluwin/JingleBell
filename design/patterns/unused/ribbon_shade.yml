@@ -1,0 +1,14 @@
+id: ribbon_shade
+name: 낮게 드리운 눈덩이
+kind: normal
+tell: 눈덩이에 숨거나 옆으로 비키세요
+cue: {shape: veil, marks: 3, accent: '#e8ae24'}
+rest: 2300
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 1850, note: gold, travel: 1150, count: 4, offset: 0.65, target: invite}
+  - {at: 2200, hazard: veil, duration: 2400, angularSpeed: 1.05}
+  - {at: 4050, note: gold, travel: 1150, count: 4, offset: -0.65, target: invite}
+  - {at: 5300, hazard: area}
+  - {at: 6200, note: gold, travel: 1000, count: 4, offset: -0.65, target: invite}

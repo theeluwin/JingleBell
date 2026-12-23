@@ -1,0 +1,10 @@
+dist/
+game/generated/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+.env*
+resources/drafts/
+.DS_Store

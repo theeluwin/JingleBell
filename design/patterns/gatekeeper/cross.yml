@@ -1,0 +1,20 @@
+id: cross
+name: 맞물리는 네 갈래
+kind: normal
+tell: 제자리와 옆자리에서 번갈아 공명하세요
+cue: {shape: cross, marks: 2, accent: '#e8ae24', emblem: radial-spokes, motion: cross, rays: 5}
+rest: 450
+directionCycle: [5, 4, 5, 5]
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 5}
+  - {at: 1850, note: gold, travel: 1150, count: 4}
+  - {at: 2500, note: black, travel: 1050, count: 5}
+  - {at: 3100, note: gold, travel: 1150, count: 5, offset: 0.48, target: invite}
+  - {at: 3750, note: black, travel: 1050, count: 5}
+  - {at: 4400, note: gold, travel: 1150, count: 4}
+  - {at: 5000, note: burst, travel: 760, count: 5}
+  - {at: 5250, note: burst, travel: 760, count: 5}
+  - {at: 5850, note: gold, travel: 1150, count: 5, offset: -0.48, target: invite}
+  - {at: 6500, note: black, travel: 1050, count: 4}
+  - {at: 7100, note: gold, travel: 1150, count: 5}

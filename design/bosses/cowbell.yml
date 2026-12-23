@@ -1,0 +1,78 @@
+id: cowbell
+name: 수정종
+description: 송곳과 전기를 피하고 공명으로 빙하를 깨세요
+bellType: cowbell
+target: 216
+breakThreshold: 5
+breakMultiplier: 2.4
+
+phases:
+  - {mode: mix, opener: pizza_turn, second: warden_march, pool: [pizza_turn, pizza_cross, warden_march]}
+  - {mode: mix, opener: pizza_screw, second: pizza_cross, pool: [pizza_cross, pizza_screw, warden_march]}
+
+accent: '#376cc5'
+difficulty: 6
+restFactor: 1
+decay: 5.3
+decayPressure: 1.05
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: true
+specials:
+- ring
+- area
+- orbit
+- veil
+- pizza
+- spikes
+specialCycle: []
+specialEvery: 0
+parryRewardScale: 0.72
+phaseStrainGain:
+- 1
+- 1.25
+breakDecayDelay: 7800
+quietDuration: 420
+breakMinDuration: 2100
+breakMaxDuration: 3100
+policy:
+  signatures:
+  - spikes
+  - pizza
+  wideArena: true
+  reverseHazards: true
+  field:
+    firstCycle: 4
+    cycleGap: 6
+    maxUses: 2
+    waitForLances: 5
+    arms:
+    - - 3
+      - 4
+    - - 4
+      - 3
+    - - 4
+      - 3
+  lances:
+    after: 2
+    repeatAfter: 2
+  practiceIce:
+    slices: 3
+    angularHalfWidth: 0.46
+  separateCadence: true
+cards:
+- 황금 음표에 공명하면 빙하가 하나씩 깨져요
+- 전기에 닿으면 잠시 마비돼요
+illustration: cowbell
+timing:
+  ring:
+  - 740
+  - 185
+  area:
+  - 820
+  - 390
+practice:
+- pizza_turn
+- pizza_cross
+- pizza_screw
+- warden_march

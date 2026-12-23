@@ -1,0 +1,20 @@
+# 한 몸체를 두 번 배치하고 왼쪽과 오른쪽의 반동을 분리한다.
+size: 0.205
+instances:
+  - {at: [-0.66, 0.08, 0.06], scale: 1, swing: -0.12, voice: left}
+  - {at: [0.66, -0.08, -0.05], scale: 0.84, swing: 0.12, voice: right,
+     idleGain: -1, trembleGain: -0.8, impactGain: -0.85}
+motion: {resonance: 0.65}
+body:
+  - {use: cup}
+  - {shape: torus, radius: 0.12, tube: 0.035, at: [0, 0.855, 0], material: loop}
+  - {use: bow, at: [0, 0.70, 0]}
+clapper:
+  - {use: hammer}
+palette:
+  metal: [207, 221, 221]
+  lip: [245, 248, 242]
+  inside: [60, 76, 79]
+  clapper: [232, 174, 64]
+  stem: [112, 136, 136]
+  loop: [182, 205, 205]

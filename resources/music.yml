@@ -1,0 +1,7 @@
+# 곡 ID = tracks/의 파일명
+menu: main
+playback:
+  fadeOut: 0.55
+  fadeIn: 0.22
+  entryFadeOut: 0.8
+  decodeSampleRate: 32000

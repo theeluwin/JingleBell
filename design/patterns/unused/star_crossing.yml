@@ -1,0 +1,15 @@
+id: star_crossing
+name: 두 높이의 장식
+kind: normal
+tell: 공명하고 가시공을 넘은 뒤 눈덩이에 숨으세요
+cue: {shape: orbit, marks: 3, accent: '#e8ae24'}
+rest: 2350
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 2100, hazard: orbit, duration: 2800, angularSpeed: 1.35}
+  - {at: 2750, note: gold, travel: 1150, count: 4, offset: -0.55, target: invite, optional: true}
+  - {at: 2860, note: black, travel: 1050, count: 4, authoredOffset: -0.55}
+  - {at: 4050, note: gold, travel: 1150, count: 4, offset: 0.7, target: invite}
+  - {at: 5450, hazard: veil, duration: 2100, direction: -1, angularSpeed: 1.15}
+  - {at: 7750, note: gold, travel: 1000, count: 4, offset: -0.4, target: invite}

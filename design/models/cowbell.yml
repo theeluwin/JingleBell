@@ -1,0 +1,58 @@
+# 각 띠의 재질 배열은 둘레를 따라 반복한다.
+size: 0.235
+outline: '#4d789a'
+instances:
+  - {at: [0, -0.08, 0]}
+motion: {strikePeriodMs: 47, strikeDecayMs: 275}
+body:
+  - shape: lathe
+    segments: 8
+    profile:
+      - [0.075, 1.02]
+      - [0.23, 0.91]
+      - [0.37, 0.67]
+      - [0.46, 0.22]
+      - [0.57, -0.48]
+      - [0.64, -0.66]
+      - [0.65, -0.78]
+      - [0.54, -0.79]
+      - [0.48, -0.55]
+      - [0.34, 0.24]
+      - [0.26, 0.60]
+      - [0.075, 0.83]
+    bands:
+      - lip
+      - &facets [metal, crystalLight, metal, crystalDeep]
+      - *facets
+      - *facets
+      - *facets
+      - lip
+      - lip
+      - inside
+      - inside
+      - inside
+      - inside
+  - shape: ribs
+    count: 4
+    angle: 0.7853981633974483
+    halfWidth: 0.013
+    profile: [[0.235, 0.91], [0.377, 0.67], [0.468, 0.22], [0.579, -0.48], [0.647, -0.66]]
+    material: frame
+  - {shape: lathe, segments: 8, profile: [[0.073, 1.09], [0.083, 1.02], [0.078, 0.98]], material: frame}
+  - {shape: torus, radius: 0.135, tube: 0.030, at: [0, 1.22, 0], material: loop}
+clapper:
+  - {shape: lathe, segments: 6, profile: [[0.026, 0.61], [0.026, -0.73]], material: stem}
+  - shape: lathe
+    segments: 6
+    profile: [[0, -0.53], [0.10, -0.64], [0.14, -0.82], [0, -1.13]]
+    material: [crystalLight, clapper]
+palette:
+  metal: [106, 164, 213]
+  crystalLight: [190, 225, 244]
+  crystalDeep: [52, 114, 177]
+  frame: [210, 232, 244]
+  lip: [227, 245, 251]
+  inside: [93, 147, 187]
+  clapper: [78, 142, 201]
+  stem: [174, 208, 228]
+  loop: [219, 237, 246]

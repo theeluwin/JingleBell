@@ -1,0 +1,41 @@
+id: ribbon
+name: 빨간 리본종
+description: 추적음을 유도하고 불꽃 고리를 넘으세요
+bellType: ribbon
+target: 174
+breakThreshold: 4
+breakMultiplier: 2.1
+
+phases:
+  - {mode: mix, opener: ribbon_volley, pool: [ribbon_volley, ribbon_question, ribbon_mirror]}
+  - {mode: mix, opener: ribbon_mirror, pool: [ribbon_volley, ribbon_question, ribbon_mirror]}
+
+accent: '#cf393b'
+difficulty: 4
+restFactor: 1
+decay: 4.3
+decayPressure: 0.9
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: true
+specials:
+- ring
+- area
+specialCycle: []
+specialEvery: 0
+policy:
+  signatures:
+  - homing
+  - ring
+cards:
+- 불꽃은 ↑를 눌러 뛰어넘으세요
+- 붉은 꼬리 음표는 굽쇠를 따라와요
+illustration: ribbon
+timing:
+  ring:
+  - 850
+  - 185
+practice:
+- ribbon_volley
+- ribbon_question
+- ribbon_mirror

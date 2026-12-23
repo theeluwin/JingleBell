@@ -1,0 +1,23 @@
+title: Crunched Battle
+composer: theeluwin
+sources: [crunched-battle.ogg, crunched-battle.mp3]
+gain: 0.162
+waitForOpening: true
+showCredit: true
+loopEnd: 205.71429166666667
+startOffset: 0.032
+attack: 0.003
+# [시작 마디, 끝 마디, 시작 배율, 끝 배율]
+balance:
+  bpm: 140
+  beatsPerBar: 4
+  ramps:
+    - [0, 14.75, 2, 2]
+    - [14.75, 15, 2, 1]
+    - [40, 40.25, 1, 2]
+    - [40.25, 47.75, 2, 2]
+    - [47.75, 48, 2, 1.25]
+    - [48, 55.75, 1.25, 1.25]
+    - [55.75, 56, 1.25, 1]
+    - [112, 112.25, 1, 2]
+    - [112.25, null, 2, 2]

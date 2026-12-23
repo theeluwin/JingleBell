@@ -1,0 +1,16 @@
+id: star_counterpoint
+name: 숨고 뛰고 다시 잇기
+kind: normal
+tell: 불꽃을 넘고 눈보라에 숨은 뒤 공명하세요
+cue: {shape: shutter, marks: 3, accent: '#e8ae24'}
+rest: 2450
+
+events:
+  - {at: 1200, note: black, travel: 1050, count: 4}
+  - {at: 1700, note: gold, travel: 950, count: 4, offset: 0.55, target: invite}
+  - {at: 2250, hazard: ring}
+  - {at: 3300, hazard: area}
+  - {at: 4200, note: gold, travel: 950, count: 4, offset: 0.55, target: invite}
+  - {at: 5100, hazard: ring}
+  - {at: 6000, hazard: veil, duration: 2300, angularSpeed: 1.12}
+  - {at: 8650, note: gold, travel: 1000, count: 4, offset: -0.5, target: invite}

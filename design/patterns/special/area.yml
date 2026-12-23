@@ -1,0 +1,6 @@
+id: area
+name: 원판의 눈보라
+kind: area
+tell: 고리에 숨어 눈보라를 피하세요
+cue: {shape: area, marks: 2, accent: '#e94b46'}
+rest: 500

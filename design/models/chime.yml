@@ -1,0 +1,53 @@
+# 관마다 길이와 회전 중심이 다르다.
+size: 0.275
+instances:
+  - {at: [0, -0.08, 0]}
+motion: {impact: 0.32, lift: 0.035, windupLift: 0.12}
+body:
+  - {shape: box, halfSize: [0.86, 0.055, 0.11], at: [0, 0.76, 0], material: silver}
+  - {shape: box, halfSize: [0.015, 0.39, 0.018], at: [0, 1.075, -0.035], material: stem}
+  - {shape: torus, radius: 0.11, tube: 0.028, at: [0, 1.54, 0], material: loop}
+  - shape: snowflake
+    at: [0, 1.12, 0.16]
+    radius: 0.28
+    count: 6
+    angle: 0.5235987755982988
+    spoke: [[0, -0.035], [1, -0.025], [1, 0.025], [0, 0.035]]
+    branch: [[0.56, 0], [0.82, 0.22], [0.73, 0.24], [0.48, 0]]
+    relief: 0.006
+    material: silver
+pendants:
+  - shape: lathe
+    segments: 8
+    at: [-0.62, 0, 0]
+    pivotY: 0.67
+    profile: [[0.025, 0.67], [0.025, 0.43], [0.13, 0.42], [0.13, -0.54], [0.095, -0.54], [0.095, 0.35]]
+    bands: &tube [stem, stem, [silver, metal], lip, [silver, metal]]
+  - shape: lathe
+    segments: 8
+    at: [-0.22, 0, 0]
+    pivotY: 0.67
+    profile: [[0.025, 0.67], [0.025, 0.43], [0.13, 0.42], [0.13, -0.94], [0.095, -0.94], [0.095, 0.35]]
+    bands: *tube
+  - shape: lathe
+    segments: 8
+    at: [0.22, 0, 0]
+    pivotY: 0.67
+    profile: [[0.025, 0.67], [0.025, 0.43], [0.13, 0.42], [0.13, -0.70], [0.095, -0.70], [0.095, 0.35]]
+    bands: *tube
+  - shape: lathe
+    segments: 8
+    at: [0.62, 0, 0]
+    pivotY: 0.67
+    profile: [[0.025, 0.67], [0.025, 0.43], [0.13, 0.42], [0.13, -1.10], [0.095, -1.10], [0.095, 0.35]]
+    bands: *tube
+palette:
+  metal: [194, 211, 222]
+  silver: [236, 242, 247]
+  lip: [225, 235, 242]
+  inside: [79, 98, 113]
+  clapper: [191, 209, 221]
+  stem: [148, 165, 179]
+  loop: [212, 225, 236]
+  wood: [137, 81, 43]
+  star: [239, 246, 251]

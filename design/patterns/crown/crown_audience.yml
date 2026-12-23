@@ -1,0 +1,24 @@
+id: crown_audience
+name: 섬광 뒤의 공명 반발
+kind: normal
+tell: 송곳을 피한 뒤 세 번 연속 공명하세요
+cue: {shape: rally, marks: 3, accent: '#e8ae24', emblem: rally-two, motion: volley, rays: 6}
+rest: 420
+directionCycle: [6, 7, 7, 8]
+
+events:
+  - {at: 1150, note: pairBlack, travel: 1050, count: 2, style: split, curve: 0, spread: 0.2, routeDirections: 4, spokeCount: 4, authoredOffset: 0}
+  - {at: 1850, note: gold, travel: 1150, count: 7}
+  - {at: 2200, hazard: orbit, crownRoll: true, duration: 3200, angularSpeed: 1.06, direction: -1, anchorOffset: 0.7}
+  - {at: 2200, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 2800, note: black, travel: 1400, count: 7, style: return}
+  - {at: 3550, note: gold, travel: 1150, count: 8, offset: -0.5, target: invite, optional: true}
+  - {at: 4250, note: glide, travel: 1050, count: 2, orbitDuration: 550, orbitSpeed: -0.8, routeDirections: 2}
+  - {at: 4950, note: gold, travel: 1150, count: 7, optional: true}
+  - {at: 5400, hazard: laser, tellDuration: 1000, duration: 170, arms: 5}
+  - {at: 6400, note: arc, travel: 1300, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 7200, note: gold, travel: 1150, count: 8, offset: 0.5, target: invite}
+  - {at: 7950, hazard: spikes, tellDuration: 1400, duration: 300, arms: 5, phaseArms: [5, 6, 6]}
+  - {at: 8600, note: black, travel: 1250, count: 6, style: brake}
+  - {at: 9700, hazard: spikes, tellDuration: 1400, duration: 300, arms: 5, phaseArms: [5, 6, 6]}
+  - {at: 11250, note: rally, travel: 1100, count: 1, rally: {rounds: 3, gaps: [950, 850]}, routeDirections: 1}

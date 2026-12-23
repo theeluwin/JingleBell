@@ -1,0 +1,6 @@
+id: bridge
+name: 고리를 가로지르는 초록 길
+kind: bridge
+tell: 초록 선에서 뛰어 건너편으로 가세요
+cue: {shape: bridge, marks: 2, accent: '#347446'}
+rest: 1800

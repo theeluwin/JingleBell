@@ -1,0 +1,16 @@
+{
+  "name": "jinglebell",
+  "version": "0.70.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node scripts/compile.mjs --test && node --test \"tests/**/*.test.mjs\"",
+    "build": "node scripts/build.mjs && node --experimental-vm-modules scripts/validate-pages.mjs",
+    "preview": "node scripts/serve.mjs --preview",
+    "inspect": "node scripts/compile.mjs && node scripts/inspect.mjs"
+  }
+}

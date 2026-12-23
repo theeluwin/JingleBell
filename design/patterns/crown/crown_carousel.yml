@@ -1,0 +1,37 @@
+id: crown_carousel
+name: 머신건과 눈덩이 사이의 빛
+kind: normal
+tell: 연사 뒤에 숨고 섬광과 송곳을 피하세요
+cue: {shape: laser, marks: 4, accent: '#e8ae24', emblem: laser-rays, motion: orbit, rays: 4}
+rest: 420
+directionCycle: [7, 8, 6, 7]
+
+events:
+  - {at: 1150, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1370, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1590, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1810, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 2150, hazard: veil, duration: 3200, angularSpeed: 1.01, direction: 1, anchorOffset: -0.7}
+  - {at: 2550, note: gold, travel: 1150, count: 7}
+  - {at: 3250, note: black, travel: 1050, count: 8, style: curve, curve: 0.3}
+  - {at: 3850, hazard: area}
+  - {at: 3850, hazard: veil, minPhase: 2, duration: 3000, angularSpeed: 0.94, direction: -1, anchorOffset: 0.7}
+  - {at: 4050, note: gold, travel: 1150, count: 6, offset: -0.5, target: invite, optional: true}
+  - {at: 4800, note: black, travel: 950, count: 7, style: return, castWith: area}
+  - {at: 5800, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 6500, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 6720, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 6940, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 7160, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 7450, hazard: laser, tellDuration: 1050, duration: 170, arms: 5}
+  - {at: 7950, note: gold, travel: 1400, count: 7, offset: 0.5, style: brake, target: invite}
+  - {at: 8550, note: arc, travel: 1350, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 9250, hazard: laser, tellDuration: 1050, duration: 170, arms: 6}
+  - {at: 10000, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 10220, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 10440, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 10660, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 11100, hazard: spikes, tellDuration: 1400, duration: 300, arms: 5, phaseArms: [5, 6, 6]}
+  - {at: 11450, note: gold, travel: 1150, count: 6}
+  - {at: 12200, hazard: area}
+  - {at: 13000, note: gold, travel: 1450, count: 7, offset: -0.5, style: return, target: invite}

@@ -1,0 +1,40 @@
+# 양옆의 작은 종과 추는 같은 비율로 배치한다.
+size: 0.235
+instances:
+  - {at: [0, -0.25, 0]}
+body:
+  - {use: cup, scale: 1.05}
+  - shape: lathe
+    segments: 12
+    profile: [[0.35, 0.72], [0.40, 0.90], [0.49, 0.88], [0.49, 0.72], [0.39, 0.68]]
+    material: crown
+  - shape: peaks
+    count: 6
+    # 각 꼭짓점의 [각도 차, 반지름, 높이]
+    vertices: [[-0.23, 0.47, 0.84], [0.23, 0.47, 0.84], [0, 0.56, 1.24], [0, 0.37, 0.87]]
+    faces: [[0, 1, 2, crown], [0, 2, 3, lip], [1, 3, 2, crown]]
+  - {shape: lathe, segments: 6, profile: [[0.035, 1.44], [0.035, 0.86]], material: stem}
+  - {shape: star, radius: 0.31, at: [0, 1.53, 0.08], material: star}
+  - {shape: sphere, radius: 0.055, at: [0, 1.53, 0.10], segments: 6, rings: 4, material: gem}
+  - {use: cup, scale: 0.36, at: &left [-0.88, -0.33, 0.02]}
+  - {use: cup, scale: 0.36, at: &right [0.88, -0.33, 0.02]}
+  - {shape: lathe, segments: 6, profile: [[0.04, 0.7], [0.04, -0.15]], material: stem}
+  - {use: bow, at: [0, 0.61, 0], scale: 0.85}
+clapper:
+  - {use: hammer}
+  - {use: hammer, scale: 0.36, at: *left}
+  - {use: hammer, scale: 0.36, at: *right}
+trim:
+  - {shape: beads, count: 6, radius: 0.055, ringRadius: 0.56, at: [0, 1.23, 0], segments: 6, rings: 4, material: gem}
+palette:
+  metal: [244, 243, 225]
+  lip: [247, 192, 55]
+  inside: [45, 94, 67]
+  clapper: [244, 183, 41]
+  stem: [181, 137, 51]
+  loop: [244, 185, 48]
+  crown: [239, 174, 32]
+  star: [255, 214, 77]
+  gem: [211, 58, 62]
+  ribbon: [45, 145, 89]
+  ribbonDark: [25, 105, 64]

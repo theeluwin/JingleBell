@@ -1,0 +1,107 @@
+id: crown
+name: 성야의 왕관종
+description: 연속 섬광을 피하고 공명으로 빈틈을 여세요
+bellType: crown
+target: 210
+breakThreshold: 5
+breakMultiplier: 2.6
+
+phases:
+  - {mode: mix, opener: crown_procession, second: crown_audience, pool: [crown_procession, crown_audience]}
+  - {mode: mix, opener: crown_quadrille, second: crown_carousel, pool: [crown_quadrille, crown_carousel]}
+  - {mode: mix, opener: crown_eclipse, second: crown_horizon, pool: [crown_horizon, crown_shortcut, crown_eclipse]}
+
+accent: '#d4a52e'
+difficulty: 7
+restFactor: 1
+decay: 5.6
+decayPressure: 1.1
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: false
+specials:
+- ring
+- area
+- orbit
+- veil
+- pizza
+- laser
+- spikes
+specialCycle: []
+specialEvery: 0
+crystalArms:
+- 5
+- 6
+- 6
+quietDuration: 420
+breakDuration: 2850
+phaseBreakDurations:
+- null
+- min: 3150
+  max: 3150
+- null
+bits:
+  phase: 3
+  interval: 1250
+  burstSize: 4
+  burstRest: 1500
+  travel: 725
+  warning: 900
+  lockLead: 420
+  continuous: true
+  origins:
+  - upperLeft
+  - upperRight
+  parryable: false
+music: crown
+policy:
+  signatures:
+  - laser
+  wideArena: true
+  reverseHazards: true
+  field:
+    firstCycle: 3
+    cycleGap: 4
+    maxUses: 2
+    waitForLances: 5
+    arms:
+    - - 3
+      - 4
+    - - 4
+      - 3
+    - - 4
+      - 3
+  lances:
+    after: 1
+    repeatAfter: 0
+  practiceIce:
+    slices: 4
+    angularHalfWidth: 0.43
+  alternateCasts: true
+  limitPartners: true
+  iceOpeningPhase: 2
+  frostMissilePhase: 2
+  bonusHealPhase: 3
+  finalePhase: 3
+cards:
+- 공명이 반발될 수도 있어요
+- 붉은 선을 따라 섬광이 뻗어 나와요
+illustration: crown
+timing:
+  ring:
+  - 700
+  - 185
+  area:
+  - 800
+  - 390
+  pizza:
+  - 1350
+  - 14000
+practice:
+- crown_procession
+- crown_audience
+- crown_quadrille
+- crown_carousel
+- crown_horizon
+- crown_shortcut
+- crown_eclipse

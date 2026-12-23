@@ -1,0 +1,35 @@
+id: weaver
+name: 쌍둥이 은종
+description: 휘어지는 두 음을 피하고 황금 음표를 받으세요
+bellType: twin
+target: 124
+breakThreshold: 4
+breakMultiplier: 1.8
+
+phases:
+  - {mode: mix, opener: sweep, pool: [sweep, shutter, lure]}
+  - {mode: mix, opener: pendulum, pool: [pendulum, spiral, shutter, lure]}
+
+accent: '#bcd6eb'
+difficulty: 2
+restFactor: 1
+decay: 3.3
+decayPressure: 0.7
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: true
+specials: []
+specialCycle: []
+specialEvery: 0
+policy:
+  signatures:
+  - notes
+cards:
+- 보라 꼬리 음표는 휘어질 수 있어요
+illustration: weaver
+practice:
+- sweep
+- pendulum
+- shutter
+- spiral
+- lure

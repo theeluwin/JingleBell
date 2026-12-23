@@ -1,0 +1,34 @@
+id: crown_quadrille
+name: 네 갈래에서 여덟 갈래로 여는 섬광
+kind: normal
+tell: 연속 섬광을 피하고 빙하를 깨서 빠져나가세요
+cue: {shape: laser, marks: 5, accent: '#e8ae24', emblem: laser-rays, motion: crown, rays: 4}
+rest: 420
+directionCycle: [6, 7, 7, 8]
+joinIceTail: true
+keepBurst: true
+
+events:
+  - {at: 1400, hazard: orbit, crownRoll: true, duration: 3200, tellDuration: 1400, angularSpeed: 0.94, direction: 1, approachDistance: 0.78, reverseAt: 1750, reverseTell: 300, reversePause: 160, reverseSpeedScale: 1.04, withLaserBurst: true}
+  - {at: 1400, hazard: laser, tellDuration: 1100, duration: 170, arms: 4, burstIndex: 0, lockLead: 430}
+  - {at: 2400, hazard: laser, tellDuration: 760, duration: 170, arms: 5, burstIndex: 1, lockLead: 430}
+  - {at: 3300, hazard: laser, tellDuration: 700, duration: 170, arms: 6, burstIndex: 2, lockLead: 430}
+  - {at: 4120, hazard: laser, tellDuration: 630, duration: 170, arms: 7, burstIndex: 3, lockLead: 430}
+  - {at: 4860, hazard: laser, tellDuration: 560, duration: 170, arms: 8, burstIndex: 4, lockLead: 430}
+  - {at: 5740, hazard: area, tellDuration: 700, withLaserBurst: true, burstFinish: true}
+  - {at: 7050, note: black, travel: 1050, count: 6}
+  - {at: 7500, hazard: pizza, duration: 11000, slices: 4, angularSpeed: 0.36, angularHalfWidth: 0.43, direction: 1, frostQuestions: true}
+  - {at: 8700, note: iceGold, travel: 850, count: 4, hazardAt: 7500, gapIndex: 0, routeDirections: 4, frostMissile: {launchDelay: 300, travel: 1150, tellDuration: 650, homingStopDistance: 0.58, homingLifetime: 1900}}
+  - {at: 9600, note: iceGold, travel: 850, count: 4, hazardAt: 7500, gapIndex: 0, routeDirections: 4, frostMissile: {launchDelay: 300, travel: 1150, tellDuration: 650, homingStopDistance: 0.58, homingLifetime: 1900}}
+  - {at: 10550, note: iceGold, travel: 850, count: 4, hazardAt: 7500, gapIndex: 0, routeDirections: 4, frostMissile: {launchDelay: 300, travel: 1150, tellDuration: 650, homingStopDistance: 0.58, homingLifetime: 1900}}
+  - {at: 11500, note: iceGold, travel: 850, count: 4, hazardAt: 7500, gapIndex: 0, routeDirections: 4, frostMissile: {launchDelay: 300, travel: 1150, tellDuration: 650, homingStopDistance: 0.58, homingLifetime: 1900}}
+  - {at: 13500, note: iceGold, travel: 850, count: 4, hazardAt: 7500, gapIndex: 0, routeDirections: 4, frostRecovery: true}
+  - {at: 19900, note: black, travel: 1400, count: 7, style: return}
+  - {at: 20100, note: black, travel: 1250, count: 8, style: brake}
+  - {at: 20850, note: glide, travel: 1050, count: 2, orbitDuration: 575, orbitSpeed: 0.76, routeDirections: 2}
+  - {at: 21350, note: gold, travel: 1150, count: 7, offset: 0.5, target: invite, optional: true}
+  - {at: 22400, note: arc, travel: 1250, count: 1, style: return, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 23750, note: black, travel: 1450, count: 8, style: boomerang, curve: 0.28}
+  - {at: 25050, note: gold, travel: 1150, count: 6}
+  - {at: 25950, hazard: ring}
+  - {at: 26700, note: gold, travel: 1150, count: 7, offset: -0.5, target: invite}

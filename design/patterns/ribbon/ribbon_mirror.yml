@@ -1,0 +1,25 @@
+id: ribbon_mirror
+name: 하나에서 셋이 되는 매듭
+kind: normal
+tell: 세 추적음을 유도하며 불꽃을 넘으세요
+cue: {shape: cross, marks: 3, accent: '#e8ae24', emblem: mirror, motion: cross, family: blade, weight: 0.85, beatGap: 0.067, rays: 5}
+rest: 180
+directionCycle: [5, 5, 6, 5]
+
+events:
+  - {at: 1200, note: black, travel: 800, count: 5, weight: 0.8}
+  - {at: 1850, note: gold, travel: 1150, count: 5}
+  - {at: 3000, note: seeker, travel: 1100, count: 1, homingTurnRate: 3.2, routeDirections: 1}
+  - {at: 3400, note: seeker, travel: 1100, count: 2, homingTurnRate: 3.2, routeDirections: 2}
+  - {at: 4050, note: black, travel: 1150, count: 5, style: curve, curve: -0.4, weight: 0.8}
+  - {at: 4800, note: gold, travel: 1150, count: 5, offset: -0.5, target: invite, optional: true}
+  - {at: 5500, note: black, travel: 1250, count: 6, style: brake, weight: 0.8}
+  - {at: 6100, hazard: ring}
+  - {at: 6950, note: gold, travel: 1150, count: 5}
+  - {at: 7600, note: glide, travel: 1350, count: 2, orbitDuration: 525, orbitSpeed: -0.79, routeDirections: 2}
+  - {at: 8100, note: black, travel: 800, count: 5, weight: 0.8}
+  - {at: 8800, note: gold, travel: 1150, count: 6, offset: 0.5, target: invite}
+  - {at: 9550, hazard: area}
+  - {at: 10300, note: black, travel: 1300, count: 5, style: return, weight: 0.8}
+  - {at: 10700, note: black, travel: 800, count: 5, style: curve, curve: 0.32, weight: 0.8}
+  - {at: 11400, note: gold, travel: 1150, count: 5}

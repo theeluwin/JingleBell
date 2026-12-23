@@ -1,0 +1,16 @@
+id: star_fork
+name: 갈라지는 경로
+kind: normal
+tell: 불꽃과 눈보라 사이에 공명을 이으세요
+cue: {shape: fork, marks: 3, accent: '#e8ae24'}
+rest: 2250
+
+events:
+  - {at: 1450, note: pairBlack, travel: 1150, count: 2, style: split, curve: 0, spread: 0.2, spokeCount: 4, authoredOffset: 0}
+  - {at: 1810, note: gold, travel: 1000, count: 4, offset: 0.38, target: invite}
+  - {at: 2600, note: pairBlack, travel: 1250, count: 2, style: split, curve: 0, spread: 0.2, spokeCount: 4, authoredOffset: 0.6}
+  - {at: 3030, note: gold, travel: 1050, count: 4, offset: -0.65, target: invite}
+  - {at: 3950, hazard: ring}
+  - {at: 4600, note: gold, travel: 1000, count: 4, offset: -0.65, target: invite}
+  - {at: 5500, hazard: area}
+  - {at: 6450, note: gold, travel: 1150, count: 4, offset: 0.4, target: invite}

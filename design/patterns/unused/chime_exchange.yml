@@ -1,0 +1,13 @@
+id: chime_exchange
+name: 위아래로 답하기
+kind: normal
+tell: 가시공을 넘고 눈덩이에 숨은 뒤 공명하세요
+cue: {shape: pendulum, marks: 3, accent: '#e8ae24'}
+rest: 2400
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 2200, hazard: orbit, duration: 1700, angularSpeed: 1.35}
+  - {at: 4250, note: gold, travel: 1050, count: 4, offset: -0.45, target: invite}
+  - {at: 4700, hazard: veil, duration: 1900, direction: -1, angularSpeed: 1.18}
+  - {at: 7150, note: gold, travel: 1050, count: 4, offset: -0.45, target: invite}

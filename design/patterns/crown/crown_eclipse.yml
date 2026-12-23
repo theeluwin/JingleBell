@@ -1,0 +1,30 @@
+id: crown_eclipse
+name: 빙하와 돌아오는 음 위의 섬광
+kind: normal
+tell: 빙하를 깨고 섬광 뒤 눈보라에 숨으세요
+cue: {shape: incoming, marks: 4, accent: '#e8ae24', emblem: incoming-four, motion: fall, family: horizon, weight: 1.1, tones: [0.75, 1.5, 0.94, 1.88], beatGap: 0.13, rays: 6}
+rest: 420
+directionCycle: [6, 7, 7, 8]
+horizon: true
+
+events:
+  - {at: 1150, note: black, travel: 1050, count: 6}
+  - {at: 1600, hazard: pizza, duration: 11000, slices: 4, angularSpeed: 0.37, angularHalfWidth: 0.39, direction: -1}
+  - {at: 2300, note: black, travel: 800, count: 7, style: brake}
+  - {at: 2800, note: iceGold, travel: 850, count: 4, hazardAt: 1600, gapIndex: 0, routeDirections: 4}
+  - {at: 3700, note: iceGold, travel: 850, count: 4, hazardAt: 1600, gapIndex: 0, routeDirections: 4}
+  - {at: 4650, note: iceGold, travel: 850, count: 4, hazardAt: 1600, gapIndex: 0, routeDirections: 4}
+  - {at: 5100, note: black, travel: 1050, count: 7, style: curve, curve: -0.28}
+  - {at: 5600, note: iceGold, travel: 850, count: 4, hazardAt: 1600, gapIndex: 0, routeDirections: 4}
+  - {at: 6900, note: black, travel: 1350, count: 8, style: return}
+  - {at: 7200, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 7600, note: iceGold, travel: 850, count: 4, hazardAt: 1600, gapIndex: 0, routeDirections: 4, frostRecovery: true}
+  - {at: 8300, note: gold, travel: 1150, count: 7, offset: -0.5, target: invite, optional: true}
+  - {at: 8650, hazard: laser, tellDuration: 1000, duration: 170, arms: 5}
+  - {at: 9150, note: black, travel: 1250, count: 7, style: brake}
+  - {at: 10100, hazard: laser, tellDuration: 950, duration: 170, arms: 6}
+  - {at: 10500, note: black, travel: 1450, count: 8, style: boomerang, curve: 0.3}
+  - {at: 11550, hazard: laser, tellDuration: 900, duration: 170, arms: 7}
+  - {at: 12400, note: gold, travel: 1150, count: 6}
+  - {at: 12950, hazard: area}
+  - {at: 13750, note: gold, travel: 1450, count: 7, offset: 0.5, style: return, target: invite}

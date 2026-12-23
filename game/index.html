@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="징글벨: 종은 두 번 울린다">
+    <title>징글벨: 종은 두 번 울린다</title>
+    <link rel="stylesheet" href="./font.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="modulepreload" href="./engine.js">
+    <link rel="modulepreload" href="./render.js">
+    <link rel="modulepreload" href="./data.js">
+    <link rel="modulepreload" href="./stage-tree.js">
+    <link rel="modulepreload" href="./bells.js">
+    <link rel="modulepreload" href="./audio.js">
+    <link rel="modulepreload" href="./motion.js">
+    <link rel="modulepreload" href="./generated/campaign.js">
+    <link rel="modulepreload" href="./generated/models.js">
+    <link rel="modulepreload" href="./generated/scene.js">
+    <link rel="modulepreload" href="./generated/sound.js">
+    <link rel="modulepreload" href="./generated/resources.js">
+    <link rel="modulepreload" href="./generated/physics.js">
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true">
+      <defs>
+        <symbol id="i-arrow" viewBox="0 0 32 32">
+          <path d="M7 16h18M17 7l9 9-9 9"/>
+        </symbol>
+        <symbol id="i-bell" viewBox="0 0 36 40">
+          <path d="M15 7a3 3 0 0 1 6 0M7 20c0-8 4-11 11-11s11 3 11 11l3 10H4zM14 34c1 5 7 5 8 0"/>
+        </symbol>
+        <symbol id="i-fork" viewBox="0 0 42 44">
+          <path d="M13 5v15a8 8 0 0 0 16 0V5M21 28v11M7 10H3m36 0h-4"/>
+        </symbol>
+        <symbol id="i-lock" viewBox="0 0 32 36">
+          <path d="M9 15V9a7 7 0 0 1 14 0v6"/>
+          <rect x="5" y="15" width="22" height="17" rx="4"/>
+          <path d="M16 22v4"/>
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 32 32">
+          <path d="m16 3 4 8 9 1-6 7 2 10-9-5-9 5 2-10-6-7 9-1z"/>
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18"/>
+        </symbol>
+        <symbol id="i-sound" viewBox="0 0 26 26">
+          <path d="M4 10h5l5-5v16l-5-5H4zM18 9c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/>
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 26 26">
+          <path d="M7 5v16M19 5v16"/>
+        </symbol>
+      </defs>
+    </svg>
+    <main id="app" class="app">
+      <section id="homeScreen" class="screen home-screen" aria-label="시작 화면">
+        <div class="home-tools">
+          <button id="storyReplay" class="plain-icon" type="button" aria-label="크리스마스 카드 다시 보기">
+            <svg viewBox="0 0 28 25" aria-hidden="true">
+              <rect x="3" y="4" width="22" height="17" rx="2"/>
+              <path d="m3 5 11 9L25 5"/>
+            </svg>
+          </button>
+          <button id="soundButton" class="plain-icon" type="button" aria-label="소리 끄기" aria-pressed="true">
+            <svg aria-hidden="true">
+              <use href="#i-sound"/>
+            </svg>
+            <span class="mute-slash" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="home-main">
+          <h1>징글벨<span>종은 두 번 울린다</span>
+          </h1>
+          <div class="home-art" aria-hidden="true"><span class="paper-spark s1">✦</span><span class="paper-spark s2">✧</span><span class="paper-spark s3">✦</span>
+            <div class="hanging-thread"></div>
+            <canvas id="homeBell"></canvas>
+            <svg class="holly holly-left" viewBox="0 0 100 60">
+              <path d="M45 47C8 44 10 22 14 12c16 2 32 10 31 35M45 47c-5-34 13-36 23-36 6 17 2 31-23 36"/>
+              <circle cx="46" cy="46" r="7"/>
+              <circle cx="58" cy="48" r="6"/>
+            </svg>
+            <svg class="holly holly-right" viewBox="0 0 100 60">
+              <path d="M45 47C8 44 10 22 14 12c16 2 32 10 31 35M45 47c-5-34 13-36 23-36 6 17 2 31-23 36"/>
+              <circle cx="46" cy="46" r="7"/>
+              <circle cx="58" cy="48" r="6"/>
+            </svg>
+          </div>
+          <button id="startButton" class="cookie-button main-button" type="button"><span>시작</span>
+          </button>
+        </div>
+        <p class="home-credit">만든이: theeluwin · <a href="./audio/CREDITS.txt" target="_blank" rel="noopener">음원 정보</a>
+        </p>
+      </section>
+      <section id="storyScreen" class="screen story-screen" aria-label="크리스마스 카드" hidden>
+        <button id="storyBack" class="plain-icon screen-back" type="button" aria-label="시작 화면으로">
+          <svg class="turn-left" aria-hidden="true">
+            <use href="#i-arrow"/>
+          </svg>
+        </button>
+        <article class="christmas-card">
+          <div class="card-stripe" aria-hidden="true"></div>
+          <h2>트리에 달 종들이<br>제 소리를 잃었어요</h2>
+          <div class="story-art" aria-hidden="true">
+            <canvas id="storyTree" class="story-tree"></canvas>
+          </div>
+          <p class="story-message" data-game-text>조율을 도와주세요</p>
+          <button id="storyContinue" class="cookie-button" type="button"><span>계속</span>
+          </button>
+        </article>
+      </section>
+      <section id="stageScreen" class="screen stage-screen" aria-label="스테이지 선택 화면" hidden>
+        <header class="screen-heading">
+          <button id="stageExit" class="text-button" type="button">나가기</button>
+          <p id="campaignBest" class="campaign-best" hidden></p>
+        </header>
+        <div class="stage-main">
+          <div id="stageCarousel" class="stage-carousel" role="region" aria-label="크리스마스 트리의 종 선택" tabindex="0">
+            <div id="stagePortrait" class="stage-portrait">
+              <canvas id="stageTree" role="img" aria-label="종이 나선으로 걸린 크리스마스 트리"></canvas>
+              <button id="stageBellButton" class="stage-bell-target" type="button" aria-label="선택한 종 조율하기" hidden></button>
+            </div>
+          </div>
+          <footer class="stage-footer">
+            <div class="stage-navigation">
+              <button id="stagePrev" class="carousel-arrow" type="button" aria-label="이전 종">
+                <svg class="turn-left" aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </button>
+              <div class="stage-caption">
+                <h2 id="stageName" aria-live="polite">고양이 방울</h2>
+                <p id="stageBest" class="stage-best"></p>
+              </div>
+              <button id="stageNext" class="carousel-arrow" type="button" aria-label="다음 종">
+                <svg aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </button>
+            </div>
+            <button id="stageStart" class="cookie-button" type="button"><span data-game-text>조율하기</span>
+            </button>
+          </footer>
+        </div>
+      </section>
+      <section id="battleScreen" class="screen battle-screen" aria-label="조율 화면" hidden>
+        <header class="battle-top">
+          <div id="trackCredit" class="track-credit" hidden>
+            <svg viewBox="0 0 22 22" aria-hidden="true">
+              <path d="M3 9v4M7 5v12M11 2v18M15 7v8M19 9v4"/>
+            </svg>
+            <span id="trackTitle"></span><small id="trackByline">작곡 <b id="trackComposer"></b></small>
+          </div>
+          <div id="lifePips" class="sr-only" role="img" aria-live="polite" aria-label="집중 6 / 6"></div>
+          <div class="lesson-keys"><span>키보드</span><kbd>WASD</kbd><span>또는</span><kbd>방향키</kbd><i></i><kbd>Space</kbd>
+          </div>
+          <button id="battleMenu" class="plain-icon" type="button" aria-label="전투 메뉴 열기">
+            <svg aria-hidden="true">
+              <use href="#i-menu"/>
+            </svg>
+          </button>
+        </header>
+        <div id="arena" class="arena">
+          <canvas id="gameCanvas" aria-label="굽쇠는 아래에 고정됩니다 · 검은 음표는 피하고 황금 음표에 공명하세요"></canvas>
+          <div id="tutorialHint" class="tutorial-hint" role="status" aria-live="polite" aria-atomic="true" hidden>
+            <div id="lessonProgress" aria-hidden="true"><i></i><i></i><i></i><i></i>
+            </div>
+            <div id="lessonGoal" class="lesson-goal" aria-hidden="true" hidden>
+              <span id="lessonMarks" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span id="lessonClock" aria-hidden="true"><i></i></span>
+            </div>
+            <div class="lesson-instruction">
+              <svg class="lesson-art" viewBox="0 0 54 54" aria-hidden="true">
+                <g stroke="#443929" stroke-width="2.1">
+                  <g class="art-tune">
+                    <circle cx="27" cy="25" r="21" fill="#fff" stroke="#a5afb5" stroke-width="3"/>
+                    <path d="M12 26Q9 19 17 17Q20 9 27 12Q35 9 38 17Q45 19 42 26Q45 33 36 35Q32 41 27 38Q18 41 16 33Q10 33 12 26Z" fill="#a5e2bd" stroke="#419365" stroke-width="1.5"/>
+                    <path d="M27 31V44" stroke="#2b985a" stroke-width="4"/>
+                    <path d="M22 37v5a5 5 0 0 0 10 0v-5M27 47v5" stroke-width="2.8"/>
+                    <use href="#i-bell" x="15" y="10" width="24" height="25" fill="#ffcf53"/>
+                  </g>
+                  <g class="art-avoid">
+                    <path d="M3 35Q27 48 51 35" stroke="#a8afb6" stroke-width="4"/>
+                    <path d="M19 40Q27 43 35 40" stroke="#c85649" stroke-width="4"/>
+                    <path d="M31 25V6Q40 9 39 17Q36 13 31 13" fill="#302b29" stroke="#302b29" stroke-width="3"/>
+                    <ellipse cx="25" cy="26" rx="7" ry="5.7" transform="rotate(-23 25 26)" fill="#302b29" stroke="#302b29"/>
+                    <path d="M13 33l-8-6 6-7M41 33l8-6-6-7" stroke="#b54838" stroke-width="3"/>
+                  </g>
+                  <g class="art-gold">
+                    <path d="M5 34Q27 47 49 34" stroke="#94a1a8" stroke-width="3"/>
+                    <circle cx="27" cy="31" r="17" fill="#ffe593" fill-opacity=".64" stroke="#c18a14"/>
+                    <path d="M33 19V4Q42 7 41 15Q37 11 33 11" fill="#392b27"/>
+                    <path d="M27 12l9 9-9 9-9-9z" fill="#ffd64f"/>
+                    <path d="M24 20l3-3" stroke="#fff"/>
+                    <path d="M21 34v5a6 6 0 0 0 12 0v-5M27 45v6" stroke-width="3"/>
+                    <path d="M9 13l4 4M43 25l4-2" stroke="#c68f21"/>
+                  </g>
+                  <g class="art-return">
+                    <path d="M12 37l6-9M19 45l7-10M31 43l4-8" stroke="#48a47b" stroke-width="2.8"/>
+                    <path d="M35 17V4Q44 7 43 15Q39 11 35 11" fill="#28765d" stroke="#205640"/>
+                    <path d="M29 11l9 9-9 9-9-9z" fill="#64dd9c" stroke="#205640"/>
+                    <path d="M26 19l3-3" stroke="#fff"/>
+                    <path d="M12 7v9m-4-4h8M44 27v7m-3-4h6" stroke="#329465"/>
+                  </g>
+                  <g class="art-break">
+                    <ellipse cx="27" cy="39" rx="23" ry="8" stroke="#75c4a2" fill="#ddf7e9"/>
+                    <ellipse cx="27" cy="39" rx="14" ry="4" stroke="#3b976c"/>
+                    <use href="#i-bell" x="10" y="6" width="34" height="36" fill="#ffd46a" transform="rotate(22 27 25)"/>
+                    <path d="M13 8l3 5M6 16l5 1M42 14l6-4M44 21l6 1" stroke="#267953"/>
+                  </g>
+                </g>
+              </svg>
+              <span class="lesson-copy">
+                <span id="lessonReason"></span><span id="lessonAction"></span>
+                <span id="tuneGoal" class="tune-goal" hidden><span id="tuneLabel"></span><span id="tunePercent" aria-hidden="true"></span></span>
+              </span>
+            </div>
+          </div>
+          <span id="lessonFill" class="sr-only" role="progressbar" aria-label="울림" aria-valuemin="0" aria-valuemax="100" hidden></span>
+        </div>
+        <div class="control-pad" aria-label="조작 버튼">
+          <button id="jumpButton" class="direction-button pad-up" type="button" aria-label="안쪽으로 점프">
+            <svg class="turn-up" aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+          <button id="leftButton" class="direction-button pad-left" type="button" aria-label="왼쪽으로 이동">
+            <svg class="turn-left" aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+          <button id="actionButton" class="action-button" type="button" aria-label="공명과 조율 · 한 번 누르면 공명, 계속 누르면 예열 후 조율"><span id="actionFill" class="action-fill" aria-hidden="true"></span>
+            <svg aria-hidden="true">
+              <use href="#i-fork"/>
+            </svg>
+          </button>
+          <button id="rightButton" class="direction-button pad-right" type="button" aria-label="오른쪽으로 이동">
+            <svg aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+          <button id="hideButton" class="direction-button pad-down" type="button" aria-label="고리 안에 숨기 · 누른 채 유지">
+            <svg class="turn-down" aria-hidden="true">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+    <div id="bossCardOverlay" class="modal-overlay" hidden>
+      <section class="modal-card boss-card" role="dialog" aria-modal="true" aria-labelledby="bossCardTitle" aria-describedby="bossCardText">
+        <button id="bossCardBack" class="plain-icon" type="button" aria-label="이전 안내" hidden>
+          <svg class="turn-left" aria-hidden="true">
+            <use href="#i-arrow"/>
+          </svg>
+        </button>
+        <button id="bossCardClose" class="plain-icon" type="button" aria-label="안내 닫기">
+          <svg aria-hidden="true">
+            <use href="#i-close"/>
+          </svg>
+        </button>
+        <h2 id="bossCardTitle"></h2>
+        <div class="card-study">
+          <canvas id="bossCardImage" width="640" height="300" aria-hidden="true"></canvas>
+          <span id="bossCardProgress" hidden></span>
+        </div>
+        <p id="bossCardText" aria-live="polite"></p>
+        <button id="bossCardStart" type="button" class="cookie-button"><span>조율하기</span>
+        </button>
+      </section>
+    </div>
+    <div id="pauseOverlay" class="modal-overlay" hidden>
+      <section class="pause-card modal-card" role="dialog" aria-modal="true" aria-label="전투 메뉴" aria-describedby="pauseBossName">
+        <h2 id="pauseBossName"></h2>
+        <button id="resumeButton" class="cookie-button" type="button"><span>이어서하기</span>
+        </button>
+        <button id="retryButton" class="outlined-button" type="button">다시하기</button>
+        <button id="battleExit" class="text-button" type="button">나가기</button>
+      </section>
+    </div>
+    <div id="resultOverlay" class="modal-overlay" hidden>
+      <section class="result-card modal-card" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+        <svg id="resultSymbol" class="result-symbol" aria-hidden="true">
+          <use href="#i-bell"/>
+        </svg>
+        <p id="resultKicker" class="result-kicker"></p>
+        <h2 id="resultTitle">조율 완료</h2>
+        <p id="resultMessage"></p>
+        <button id="resultPrimary" class="cookie-button" type="button"><span>나가기</span>
+        </button>
+        <button id="resultSecondary" class="text-button" type="button">다시하기</button>
+      </section>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

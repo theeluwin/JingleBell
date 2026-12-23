@@ -1,0 +1,36 @@
+id: warden_march
+name: 세 번의 머신건과 송곳
+kind: normal
+tell: 네 발씩 피하고 마지막 황금 음표를 받으세요
+cue: {shape: burst, marks: 4, accent: '#e8ae24', emblem: alternating, motion: alternate, chargeDuration: 1110, family: warden, weight: 1.25, beatGap: 0.105, rays: 7}
+rest: 420
+directionCycle: [7, 6, 7, 7]
+
+events:
+  - {at: 1200, note: burst, travel: 552, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1400, note: burst, travel: 552, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1600, note: burst, travel: 552, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1800, note: burst, travel: 552, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 2600, note: gold, travel: 1150, count: 7}
+  - {at: 3300, note: glide, travel: 1196, count: 2, orbitDuration: 500, orbitSpeed: -0.77, routeDirections: 2}
+  - {at: 3800, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 4550, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 4750, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 4950, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 5150, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 5700, note: seeker, travel: 1012, count: 2, homingTurnRate: 3, routeDirections: 2}
+  - {at: 5950, note: gold, travel: 1400, count: 7, offset: -0.5, style: brake, target: invite}
+  - {at: 7175, note: arc, travel: 1375, count: 1, style: straight, target: fixed, arcHalfAngle: 1.5707963267948966, weight: 2.1, routeDirections: 1, fixedAimAngle: 3.141592653589793, pairCurve: 0}
+  - {at: 8300, hazard: area}
+  - {at: 8425, note: arc, travel: 1375, count: 1, style: straight, target: fixed, arcHalfAngle: 1.5707963267948966, weight: 2.1, routeDirections: 1, fixedAimAngle: 0, pairCurve: 0}
+  - {at: 9300, note: burst, travel: 552, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 9500, note: burst, travel: 552, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 9700, note: burst, travel: 552, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 9900, note: burst, travel: 552, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 10750, note: gold, travel: 1150, count: 7, offset: 0.5, target: invite}
+  - {at: 11700, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 11850, note: black, travel: 730, count: 5, routeDirections: 5, crystalCadence: true}
+  - {at: 12170, note: black, travel: 730, count: 5, routeDirections: 5, crystalCadence: true}
+  - {at: 12860, note: gold, travel: 860, count: 6, crystalCadence: true}
+  - {at: 13510, note: black, travel: 820, count: 6, style: brake, routeDirections: 6, crystalCadence: true}
+  - {at: 14210, note: gold, travel: 920, count: 7, offset: -0.5, target: invite, crystalCadence: true}

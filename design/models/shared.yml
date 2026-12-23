@@ -1,0 +1,82 @@
+# 각 모델의 palette와 motion은 이 값을 덮어쓴다.
+defaults:
+  outline: '#262626'
+  palette:
+    ribbon: [197, 59, 56]
+    ribbonDark: [138, 37, 39]
+    star: [246, 196, 73]
+    gem: [211, 58, 62]
+    finish: [218, 165, 59]
+    enamel: [250, 243, 220]
+    holly: [28, 113, 66]
+    hollyLight: [69, 151, 89]
+    berry: [218, 52, 61]
+  preview:
+    body: [165, 173, 168]
+    inside: [100, 108, 104]
+    ribbon: [155, 163, 158]
+    ribbonDark: [116, 126, 120]
+    outline: '#77857d'
+  motion:
+    strikePeriodMs: 53
+    strikeDecayMs: 185
+    impact: 1
+    resonance: 1
+    drop: 0
+    twist: 0
+    lift: 0
+    windupLift: 0
+
+# 회전체는 위에서 아래로 [반지름, 높이]를 잇는다. bands는 인접 두 점 사이의 재질.
+parts:
+  cup:
+    shape: lathe
+    segments: 12
+    profile:
+      - [0.04, 0.70]
+      - [0.26, 0.67]
+      - [0.40, 0.43]
+      - [0.45, 0.04]
+      - [0.64, -0.45]
+      - [0.83, -0.68]
+      - [0.85, -0.79]
+      - [0.75, -0.80]
+      - [0.57, -0.48]
+      - [0.36, 0.07]
+      - [0.30, 0.45]
+      - [0.04, 0.55]
+    bands: [metal, metal, metal, metal, metal, lip, lip, inside, inside, inside, inside]
+  hammer:
+    shape: group
+    parts:
+      - {shape: lathe, segments: 7, profile: [[0.035, 0.47], [0.035, -0.74]], material: stem}
+      - {shape: sphere, radius: 0.155, at: [0, -0.77, 0], segments: 8, rings: 5, material: clapper}
+  bow:
+    shape: bow
+    # 한쪽 리본의 매듭과 꼬리. 반대쪽은 x축 부호만 뒤집는다.
+    vertices:
+      - [0.08, 0, 0.12]
+      - [0.46, 0.15, 0]
+      - [0.50, -0.16, 0.025]
+      - [0.11, -0.09, 0.14]
+      - [0.30, -0.005, 0.21]
+      - [0.09, -0.06, 0.075]
+      - [0.18, -0.08, 0.10]
+      - [0.31, -0.39, 0.04]
+      - [0.22, -0.35, 0.12]
+      - [0.17, -0.43, 0.09]
+    faces:
+      - [0, 1, 4, ribbonDark]
+      - [1, 2, 4, ribbon]
+      - [2, 3, 4, ribbonDark]
+      - [3, 0, 4, ribbon]
+      - [5, 6, 8, ribbon]
+      - [6, 7, 8, ribbonDark]
+      - [5, 8, 9, ribbon]
+    knot: {radius: 0.12, at: [0, -0.015, 0.16], segments: 6, rings: 4, material: ribbon}
+
+# 과거 패턴에서 몸짓을 일부 생략한 경우의 추가 회전과 멈춤.
+gesture:
+  twistShapes: [cross, spiral, refraction]
+  twistPatterns: [cross, spiral, refraction]
+  heldPatterns: [split, ratchet, ribbon_feint]

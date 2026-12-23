@@ -1,0 +1,7 @@
+# 반지름 1, 시간 ms, 각도 rad.
+notes: {referenceTravel: 1100, exponent: 0.9, minScale: 0.72, maxScale: 1.28, minRadius: 0.018, maxRadius: 0.052}
+arc: {dangerTail: 100, fadeStart: 15, visualTail: 200}
+rolling: {frostTrack: 0.95, frostRadius: 0.14, snowInner: 0.655, snowOuter: 0.945}
+crystal: {widthScale: 2, kneeScale: 0.74, backLength: 0.07, concavity: 0.20}
+electric: {reach: 1.06, halfWidth: 0.017}
+reply: {turnRate: 0.72, turnBudget: 0.30, lockFraction: 0.68}

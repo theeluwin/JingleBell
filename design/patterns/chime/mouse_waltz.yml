@@ -1,0 +1,28 @@
+id: mouse_waltz
+name: 눈덩이와 원판 뒤의 가시공
+kind: normal
+tell: 눈보라에 숨은 뒤 가시공을 넘으세요
+cue: {shape: veil, marks: 3, accent: '#e8ae24', emblem: chime-curtain, motion: fold, family: spell, weight: 0.65, tones: [1, 1.25, 1.5, 2], beatGap: 0.1, rays: 5}
+rest: 500
+directionCycle: [5, 6, 6, 5]
+
+events:
+  - {at: 1200, note: black, travel: 1050, count: 5, style: curve, curve: 0.26}
+  - {at: 1850, note: gold, travel: 1150, count: 6}
+  - {at: 2200, hazard: veil, duration: 3300, angularSpeed: 0.97, direction: -1, anchorOffset: 0.65}
+  - {at: 3150, note: black, travel: 1050, count: 6, style: curve, curve: -0.26}
+  - {at: 3750, note: black, travel: 1456, count: 5, style: brake}
+  - {at: 4200, hazard: area}
+  - {at: 4450, note: gold, travel: 1150, count: 5, offset: -0.5, target: invite, optional: true}
+  - {at: 5100, note: black, travel: 1232, count: 6, style: return}
+  - {at: 5800, note: gold, travel: 1035, count: 6}
+  - {at: 6100, note: seeker, travel: 1100, count: 2, homingTurnRate: 2.9, routeDirections: 2}
+  - {at: 6400, note: arc, travel: 1250, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 7250, note: gold, travel: 1150, count: 6, offset: 0.5, target: invite}
+  - {at: 7300, hazard: orbit, duration: 3300, angularSpeed: 1.04, direction: 1, anchorOffset: -0.65}
+  - {at: 8000, note: glide, travel: 1120, count: 2, orbitDuration: 575, orbitSpeed: -0.75, routeDirections: 2}
+  - {at: 8750, note: gold, travel: 1150, count: 5, optional: true}
+  - {at: 9400, note: pairBlack, travel: 1050, count: 2, style: split, curve: 0, spread: 0.2, spokeCount: 4, authoredOffset: 0}
+  - {at: 10100, note: gold, travel: 1150, count: 6, offset: -0.5, target: invite, optional: true}
+  - {at: 10800, note: black, travel: 1300, count: 6, style: return}
+  - {at: 11550, note: gold, travel: 1150, count: 5}

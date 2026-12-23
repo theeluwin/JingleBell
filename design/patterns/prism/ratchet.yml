@@ -1,0 +1,20 @@
+id: ratchet
+name: 세 번째는 늦은 내려치기
+kind: normal
+tell: 두 번 피하고 한 박자 늦게 공명하세요
+cue: {shape: ratchet, marks: 3, accent: '#e8ae24', emblem: pause, motion: held, tones: [0.54, 0.54, 0.86], beatGap: 0.19, family: great, weight: 1.55, rays: 5}
+rest: 550
+directionCycle: [5, 5, 6, 5]
+
+events:
+  - {at: 1500, note: black, travel: 1450, count: 5, style: brake, radius: 0.038, weight: 1.55}
+  - {at: 2000, note: black, travel: 1450, count: 5, style: brake, radius: 0.038, weight: 1.55}
+  - {at: 2800, note: gold, travel: 1750, count: 6, style: brake, radius: 0.034, weight: 1.45}
+  - {at: 3600, hazard: area}
+  - {at: 4350, note: black, travel: 1450, count: 5, style: brake, radius: 0.038, weight: 1.55}
+  - {at: 4850, note: pairBlack, travel: 1450, count: 2, style: split, curve: 0, spread: 0.2, radius: 0.038, weight: 1.55, spokeCount: 4, authoredOffset: 0}
+  - {at: 5650, note: gold, travel: 1750, count: 5, offset: -0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 6300, note: arc, travel: 1150, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 7200, note: gold, travel: 1800, count: 5, style: brake, radius: 0.034, weight: 1.45}
+  - {at: 7900, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 8650, note: gold, travel: 1650, count: 5, offset: 0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}

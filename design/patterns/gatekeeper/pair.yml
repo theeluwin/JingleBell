@@ -1,0 +1,20 @@
+id: pair
+name: 번갈아 답하는 솔방울
+kind: normal
+tell: 두 번 피하고 황금 음표를 받아치세요
+cue: {shape: fork, marks: 2, accent: '#e8ae24', emblem: radial-spokes, motion: double, rays: 4}
+rest: 500
+directionCycle: [4, 4, 4, 5]
+
+events:
+  - {at: 1300, note: black, travel: 1176, count: 4}
+  - {at: 1850, note: black, travel: 924, count: 4}
+  - {at: 2400, note: gold, travel: 1035, count: 4}
+  - {at: 3050, note: black, travel: 1050, count: 5}
+  - {at: 3600, note: black, travel: 1050, count: 4}
+  - {at: 4150, note: gold, travel: 1150, count: 4, offset: -0.5, target: invite}
+  - {at: 4700, note: burst, travel: 760, count: 4}
+  - {at: 4950, note: burst, travel: 760, count: 5}
+  - {at: 5550, note: gold, travel: 1150, count: 4}
+  - {at: 6200, note: black, travel: 1050, count: 4}
+  - {at: 6800, note: gold, travel: 1150, count: 4, offset: 0.5, target: invite}

@@ -1,0 +1,20 @@
+id: brake
+name: 세 번 쏘고 다시 듣기
+kind: normal
+tell: 연사 뒤에 공명하고 세 번째 조준 뒤에 조율하세요
+cue: {shape: burst, marks: 3, accent: '#e8ae24', emblem: paired, motion: double, rays: 4}
+rest: 600
+directionCycle: [4, 4, 5, 4]
+
+events:
+  - {at: 1300, note: black, travel: 1050, count: 4}
+  - {at: 1900, note: gold, travel: 1150, count: 4, offset: 0.48, target: invite}
+  - {at: 2550, note: black, travel: 1050, count: 5}
+  - {at: 3150, note: gold, travel: 1150, count: 4}
+  - {at: 3750, note: burst, travel: 760, count: 4}
+  - {at: 4010, note: burst, travel: 760, count: 4}
+  - {at: 4270, note: burst, travel: 760, count: 5}
+  - {at: 4900, note: gold, travel: 1150, count: 4, offset: -0.48, target: invite}
+  - {at: 5550, note: black, travel: 1050, count: 4}
+  - {at: 6200, note: gold, travel: 1150, count: 4}
+  - {at: 6900, note: gold, travel: 1150, count: 5, offset: 0.4, target: invite}

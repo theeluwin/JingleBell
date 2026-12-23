@@ -1,0 +1,14 @@
+id: ribbon_bargain
+name: 받지 않는 선물
+kind: normal
+tell: 검은 음표가 없는 쪽에서 공명하세요
+cue: {shape: split, marks: 3, accent: '#e8ae24'}
+rest: 2300
+
+events:
+  - {at: 1200, note: black, travel: 1050, count: 4}
+  - {at: 1850, note: gold, travel: 1150, count: 4, offset: 0.52, target: invite, optional: true}
+  - {at: 1960, note: black, travel: 1050, count: 4, authoredOffset: 0.52}
+  - {at: 3200, note: gold, travel: 1150, count: 4, offset: -0.6, target: invite}
+  - {at: 4300, hazard: area}
+  - {at: 5260, note: gold, travel: 1000, count: 4, offset: -0.6, target: invite}

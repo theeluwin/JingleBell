@@ -1,0 +1,29 @@
+# 해금 순서. mix는 악절 조합, full은 한 곡 추첨, sequence는 순차 재생.
+stages:
+- tutorial
+- gatekeeper
+- weaver
+- prism
+- ribbon
+- chime
+- cowbell
+- crown
+composition:
+  targetBeats: 3
+  maxOrdinaryBeats: 4
+  glacierGap: 2
+cameraHalfWindow: 0.2617993877991494
+controls:
+  reverseMovement: true
+  autoTune: false
+  cameraWindow: false
+  playerLayout: single
+treeScale:
+- 0.9
+- 0.87
+- 0.76
+- 0.86
+- 0.78
+- 0.81
+- 0.79
+- 0.66

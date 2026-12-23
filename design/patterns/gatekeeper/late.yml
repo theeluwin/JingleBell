@@ -1,0 +1,19 @@
+id: late
+name: 한 박자 뒤의 황금 음표
+kind: normal
+tell: 멈췄다 오는 황금 음표를 기다리세요
+cue: {shape: trident, marks: 3, accent: '#e8ae24', emblem: radial-spokes, motion: held, tones: [0.72, 0.72, 1.08], beatGap: 0.13, rays: 4}
+rest: 500
+directionCycle: [4, 4, 5, 4]
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 1800, note: black, travel: 1050, count: 4}
+  - {at: 2500, note: gold, travel: 1400, count: 5, style: brake}
+  - {at: 3150, note: black, travel: 1050, count: 4}
+  - {at: 3700, note: black, travel: 1050, count: 4}
+  - {at: 4400, note: gold, travel: 1400, count: 4, offset: -0.5, style: brake, target: invite}
+  - {at: 5000, note: black, travel: 1050, count: 5}
+  - {at: 5650, note: gold, travel: 1150, count: 4}
+  - {at: 6300, note: black, travel: 1050, count: 4}
+  - {at: 6900, note: gold, travel: 1150, count: 4, offset: 0.5, target: invite}

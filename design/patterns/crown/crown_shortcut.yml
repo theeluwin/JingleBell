@@ -1,0 +1,28 @@
+id: crown_shortcut
+name: 방향 전환과 세 번의 공명
+kind: normal
+tell: 연속 섬광을 피하고 송곳 뒤에 다시 공명하세요
+cue: {shape: rally, marks: 3, accent: '#e8ae24', emblem: rally-two, motion: volley, family: horizon, weight: 1.1, tones: [0.75, 1.5, 0.94, 1.88], beatGap: 0.13, rays: 8}
+rest: 420
+directionCycle: [8, 7, 6, 7]
+horizon: true
+
+events:
+  - {at: 1150, note: black, travel: 1150, count: 8, style: brake}
+  - {at: 1850, note: gold, travel: 1150, count: 7}
+  - {at: 2200, hazard: orbit, duration: 3300, reverseAt: 1550, reverseTell: 300, reversePause: 140, reverseSpeedScale: 1.12, crownRoll: true, angularSpeed: 1.07, direction: 1, anchorOffset: -0.7}
+  - {at: 2800, note: black, travel: 1050, count: 6, style: curve, curve: 0.32}
+  - {at: 3500, note: gold, travel: 1150, count: 7, offset: 0.5, target: invite, optional: true}
+  - {at: 3700, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 4100, note: arc, travel: 1350, count: 1, style: return, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 4900, note: gold, travel: 1150, count: 7, optional: true}
+  - {at: 5350, hazard: laser, tellDuration: 1000, duration: 170, arms: 6}
+  - {at: 6350, note: glide, travel: 1350, count: 2, orbitDuration: 500, orbitSpeed: 0.81, routeDirections: 2}
+  - {at: 7100, note: gold, travel: 1150, count: 7, offset: -0.5, target: invite}
+  - {at: 7850, hazard: spikes, tellDuration: 1400, duration: 300, arms: 5, phaseArms: [5, 6, 6]}
+  - {at: 8550, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 8770, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 8990, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 9210, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 10350, hazard: spikes, tellDuration: 1400, duration: 300, arms: 5, phaseArms: [5, 6, 6]}
+  - {at: 12000, note: rally, travel: 1100, count: 1, rally: {rounds: 3, gaps: [950, 850]}, routeDirections: 1}

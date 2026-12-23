@@ -1,0 +1,25 @@
+id: pizza_turn
+name: 빙하를 깨며 읽는 바깥 송곳
+kind: normal
+tell: 빙하를 깨고 송곳을 피한 뒤 불꽃을 넘으세요
+cue: {shape: spikes, marks: 3, accent: '#e8ae24', emblem: alternating, motion: alternate, family: warden, weight: 1.25, beatGap: 0.105, rays: 6}
+rest: 420
+directionCycle: [6, 7, 6, 7]
+
+events:
+  - {at: 1200, note: pairBlack, travel: 966, count: 2, style: split, curve: 0, spread: 0.2, spokeCount: 4, authoredOffset: 0}
+  - {at: 1650, hazard: pizza, duration: 11000, slices: 3, angularSpeed: 0.37, angularHalfWidth: 0.46, direction: 1}
+  - {at: 2800, note: iceGold, travel: 850, count: 3, hazardAt: 1650, gapIndex: 0, routeDirections: 3}
+  - {at: 3800, note: iceGold, travel: 850, count: 3, hazardAt: 1650, gapIndex: 0, routeDirections: 3}
+  - {at: 4500, note: burst, travel: 717.6, count: 4, routeDirections: 4}
+  - {at: 5100, note: iceGold, travel: 850, count: 3, hazardAt: 1650, gapIndex: 1, routeDirections: 3}
+  - {at: 6100, note: black, travel: 1242, count: 5, style: return, routeDirections: 5}
+  - {at: 6750, note: black, travel: 966, count: 5, style: curve, curve: 0.28, routeDirections: 5}
+  - {at: 7100, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 8200, note: iceGold, travel: 850, count: 3, hazardAt: 1650, gapIndex: 0, routeDirections: 3, frostRecovery: true}
+  - {at: 8500, note: gold, travel: 1450, count: 6, offset: 0.5, style: return, target: invite}
+  - {at: 9250, note: black, travel: 1334, count: 7, style: boomerang, curve: -0.28}
+  - {at: 10000, note: gold, travel: 1150, count: 6}
+  - {at: 10750, note: black, travel: 1150, count: 7, style: brake}
+  - {at: 11650, hazard: ring}
+  - {at: 12450, note: gold, travel: 1150, count: 6}

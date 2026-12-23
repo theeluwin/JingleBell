@@ -1,0 +1,19 @@
+powerDuration: 6500
+powerMultiplier: 1.8
+angularReach: 0.115
+firstDelay: 9000
+delayRange: 2500
+nextDelay: 12000
+nextDelayRange: 4000
+maxPerKind: 1
+maxOnRing: 2
+minimumSeparation: 0.35
+nearOffset: 2.08
+offsetRange: 0.65
+fallbackOffsets:
+- 2.05
+- 2.75
+bonusOffsets:
+- 0.78
+- 1.52
+heal: 1

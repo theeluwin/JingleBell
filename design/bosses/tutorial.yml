@@ -1,0 +1,39 @@
+id: tutorial
+name: 고양이 방울
+description: ''
+bellType: cat
+target: 42
+breakThreshold: 3
+breakMultiplier: 2
+
+phases:
+  - {mode: mix, opener: tutorial_resonate, pool: [tutorial_resonate]}
+  - {mode: mix, opener: tutorial_resonate, pool: [tutorial_resonate]}
+
+accent: '#e1b448'
+difficulty: 0
+restFactor: 1
+decay: 0
+decayPressure: 0
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: false
+specials: []
+specialCycle: []
+specialEvery: 0
+tutorial: true
+passivePhases:
+- 1
+phaseTargets:
+- 42
+- 180
+phaseTuneScales:
+- 1.2
+- 1.2
+breakDuration: 3200
+breakTuneScale: 1.2
+policy:
+  signatures:
+  - notes
+practice:
+- tutorial_resonate

@@ -1,0 +1,6 @@
+id: veil
+name: 안쪽을 구르는 눈덩이
+kind: veil
+tell: 눈덩이에 숨거나 옆으로 비키세요
+cue: {shape: veil, marks: 2, accent: '#bf263c'}
+rest: 500

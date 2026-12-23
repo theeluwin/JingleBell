@@ -1,0 +1,47 @@
+id: chime
+name: 눈꽃 풍경
+description: 가시공은 뛰어넘고 눈덩이는 숨어 피하세요
+bellType: chime
+target: 186
+breakThreshold: 4
+breakMultiplier: 2.2
+
+phases:
+  - {mode: mix, opener: mouse_waltz, pool: [mouse_waltz, mouse_shade, mouse_relay]}
+  - {mode: mix, opener: mouse_relay, pool: [mouse_waltz, mouse_shade, mouse_relay]}
+
+accent: '#a8c2cb'
+difficulty: 5
+restFactor: 1
+decay: 4.8
+decayPressure: 1
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: true
+specials:
+- ring
+- area
+- orbit
+- veil
+specialCycle: []
+specialEvery: 0
+policy:
+  signatures:
+  - orbit
+  - veil
+  wideArena: true
+cards:
+- 눈덩이가 오면 ↓를 눌러 숨으세요
+- 가시공은 ↑를 눌러 뛰어넘으세요
+illustration: chime
+timing:
+  ring:
+  - 780
+  - 185
+  area:
+  - 850
+  - 400
+practice:
+- mouse_waltz
+- mouse_shade
+- mouse_relay

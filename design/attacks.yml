@@ -1,0 +1,133 @@
+# at은 접촉 시각, 발사는 at - travel.
+notes:
+  black:
+    style: straight
+    curve: 0
+    spread: 0
+    count: 4
+    originCue: inside
+    parryable: false
+    target: track
+    layout: radial
+    offset: 0
+    authoredOffset: 0
+    travel: 1050
+  gold:
+    style: straight
+    curve: 0
+    spread: 0
+    count: 4
+    originCue: inside
+    parryable: true
+    target: track
+    layout: radial
+    offset: 0
+    travel: 1150
+  arc:
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: false
+    layout: radial
+    radius: 0.03
+    halfWidth: 0
+    visual: soundArc
+    authoredOffset: 0
+    offset: 0
+    count: 1
+    travel: 1300
+  burst:
+    style: straight
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: false
+    target: track
+    layout: radial
+    attackRole: machinegun
+    authoredOffset: 0
+    offset: 0
+    count: 4
+    travel: 760
+  glide:
+    style: orbit
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: false
+    target: track
+    layout: radial
+    authoredOffset: 0
+    offset: 0
+    count: 2
+    travel: 1300
+  iceGold:
+    style: straight
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: true
+    target: hazardGap
+    layout: radial
+    optional: true
+    offset: 0.38
+    count: 3
+    travel: 850
+  pairBlack:
+    originCue: inside
+    parryable: false
+    target: track
+    layout: spokes
+    offset: 0
+    count: 2
+    travel: 1105
+  rally:
+    style: straight
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: true
+    target: track
+    layout: radial
+    offset: 0
+    count: 1
+    travel: 1100
+  seeker:
+    style: homing
+    curve: 0
+    spread: 0
+    originCue: inside
+    parryable: false
+    target: track
+    layout: radial
+    homingStopDistance: 0.5
+    homingLifetime: 3100
+    authoredOffset: 0
+    offset: 0
+    count: 3
+    travel: 1100
+hazards:
+  area: {}
+  laser:
+    mode: pulse
+    angularSpeed: 0
+    startOffset: 0
+    beamHalfWidth: 0.034
+    innerRadius: 0.2
+    outerRadius: 1.2
+  orbit: {}
+  pizza: {}
+  ring: {}
+  spikes:
+    mode: thrust
+    lockLead: 650
+    angularSpeed: 0
+    startOffset: 0
+    baseRadius: 1.5
+    baseHalfWidth: 0.092
+    tipStartRadius: 1.12
+    tipEndRadius: 0.51
+    # 즉시 생성·해제한다. 전조는 tellDuration, 유지 시간은 duration으로 정한다.
+    thrustDuration: 0
+    retractDuration: 0
+  veil: {}

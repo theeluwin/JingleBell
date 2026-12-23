@@ -1,0 +1,20 @@
+id: refraction
+name: 물러섰다 떨어지는 종
+kind: normal
+tell: 두 음이 갈라진 뒤 돌아오는 황금 음표를 받으세요
+cue: {shape: refraction, marks: 3, accent: '#e8ae24', emblem: fan, motion: held, family: great, weight: 1.55, tones: [0.56, 0.7, 0.52], beatGap: 0.19, rays: 5}
+rest: 550
+directionCycle: [5, 5, 6, 5]
+
+events:
+  - {at: 1450, note: pairBlack, travel: 1450, count: 2, style: split, curve: 0, spread: 0.2, radius: 0.038, weight: 1.55, spokeCount: 4, authoredOffset: 0}
+  - {at: 1950, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 2700, note: gold, travel: 1700, count: 6, style: return, radius: 0.034, weight: 1.45}
+  - {at: 3450, hazard: area}
+  - {at: 4250, note: pairBlack, travel: 1450, count: 2, style: split, curve: 0, spread: 0.2, radius: 0.038, weight: 1.55, spokeCount: 4, authoredOffset: 0}
+  - {at: 4750, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 5500, note: gold, travel: 1700, count: 5, offset: 0.5, style: return, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 6200, note: black, travel: 1450, count: 6, style: brake, radius: 0.038, weight: 1.55}
+  - {at: 6700, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 7200, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 8000, note: gold, travel: 1850, count: 5, style: return, radius: 0.034, weight: 1.45}

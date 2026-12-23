@@ -1,0 +1,27 @@
+id: crown_procession
+name: 음표와 불꽃 사이의 섬광
+kind: normal
+tell: 공명한 뒤 고리를 넘고 섬광을 피하세요
+cue: {shape: laser, marks: 4, accent: '#e8ae24', emblem: laser-rays, motion: crown, rays: 4}
+rest: 420
+directionCycle: [6, 7, 8, 7]
+
+events:
+  - {at: 1150, note: black, travel: 1050, count: 6, style: curve, curve: 0.26}
+  - {at: 1550, note: black, travel: 1200, count: 7, style: brake}
+  - {at: 2300, note: gold, travel: 1150, count: 8}
+  - {at: 3000, hazard: ring}
+  - {at: 3900, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 4550, note: black, travel: 1568, count: 7, style: return}
+  - {at: 4950, note: black, travel: 924, count: 6, style: curve, curve: -0.28}
+  - {at: 5650, note: gold, travel: 1035, count: 7, offset: 0.5, target: invite}
+  - {at: 6400, hazard: area}
+  - {at: 7150, note: glide, travel: 750, count: 2, orbitDuration: 500, orbitSpeed: 0.72, routeDirections: 2, castWith: area}
+  - {at: 7850, note: gold, travel: 1150, count: 7}
+  - {at: 8500, note: seeker, travel: 1100, count: 3, homingTurnRate: 3, routeDirections: 3}
+  - {at: 9200, note: black, travel: 1050, count: 7, style: curve, curve: 0.28}
+  - {at: 9900, note: gold, travel: 1150, count: 8, offset: -0.5, target: invite, optional: true}
+  - {at: 10700, hazard: laser, tellDuration: 1050, duration: 170, arms: 5}
+  - {at: 11350, note: arc, travel: 1250, count: 1, style: return, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 12200, note: gold, travel: 1150, count: 6}
+  - {at: 13200, hazard: laser, tellDuration: 1050, duration: 170, arms: 6}

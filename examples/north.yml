@@ -1,0 +1,12 @@
+# design/patterns/aurora/north.yml · at = 접촉 시각
+id: north
+name: 북쪽의 세 박자
+kind: normal
+tell: 두 번 피하고 세 번째 황금 음표에 공명하세요
+cue: {shape: fork, marks: 3, rays: 4, accent: '#9edbce'}
+rest: 45f
+events:
+  - {at: 120f, note: black, travel: 60f, count: 4}
+  - {at: 165f, note: black, travel: 48f, count: 4}
+  - {at: 215f, note: gold, travel: 66f, count: 4}
+  - {at: 320f, hazard: laser, arms: 3, tellDuration: 54f, duration: 9f}

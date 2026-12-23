@@ -1,0 +1,23 @@
+# 발사 직후 아래로 무겁게 내려앉는다.
+size: 0.245
+instances:
+  - {at: [0, -0.08, 0], scale: 1.07}
+motion: {strikePeriodMs: 79, strikeDecayMs: 285, impact: 0.52, drop: 0.16}
+body:
+  - {use: cup}
+  - {shape: torus, radius: 0.145, tube: 0.044, at: [0, 0.89, 0], material: loop}
+  - {use: bow, at: [0, 0.75, 0]}
+clapper:
+  - {use: hammer}
+trim:
+  - shape: lathe
+    segments: 12
+    profile: [[0.754, -0.575], [0.778, -0.615], [0.792, -0.642]]
+    material: finish
+palette:
+  metal: [230, 165, 48]
+  lip: [255, 207, 79]
+  inside: [87, 53, 26]
+  clapper: [245, 192, 71]
+  stem: [139, 92, 35]
+  loop: [220, 160, 47]

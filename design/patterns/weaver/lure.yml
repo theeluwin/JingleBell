@@ -1,0 +1,20 @@
+id: lure
+name: 두 종의 다른 약속
+kind: normal
+tell: 검은 음표가 뒤따르는 황금 음표는 보내세요
+cue: {shape: lure, marks: 2, accent: '#e8ae24', emblem: bargain, motion: choice, tones: [0.82, 1.12], beatGap: 0, family: duet, weight: 0.9, rays: 3}
+rest: 450
+directionCycle: [3, 4, 4, 3]
+
+events:
+  - {at: 1250, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 3, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 1900, note: gold, travel: 1081, count: 4, offset: 0.55, target: invite, weight: 0.9, optional: true, voice: 1}
+  - {at: 2100, note: pairBlack, travel: 799, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 2850, note: gold, travel: 1081, count: 3, weight: 0.9, voice: 1}
+  - {at: 3500, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.2, spokeCount: 3, voice: both, weight: 0.9, aimOffset: 0.1, pairCurve: -0.25, offset: 0.1, authoredOffset: 0}
+  - {at: 4150, note: gold, travel: 1081, count: 4, offset: -0.55, target: invite, weight: 0.9, voice: 1}
+  - {at: 4800, note: pairBlack, travel: 1128, count: 2, style: curve, curve: 0, spread: 0.3, spokeCount: 4, voice: both, weight: 0.9, pairCurve: 0.27, authoredOffset: 0}
+  - {at: 5500, note: gold, travel: 1081, count: 3, weight: 0.9, voice: 1}
+  - {at: 6150, note: pairBlack, travel: 987, count: 2, style: curve, curve: -0.18, spread: 0.12, spokeCount: 3, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 6850, note: gold, travel: 1081, count: 4, offset: 0.5, style: curve, curve: -0.2, target: invite, weight: 0.9, voice: 1}
+  - {at: 7550, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 0}

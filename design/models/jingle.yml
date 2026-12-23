@@ -1,0 +1,24 @@
+# 바깥 구면을 줄여 안쪽 면을 만들고 네 띠에 일정 간격으로 틈을 낸다.
+size: 0.235
+instances:
+  - {at: [0, -0.08, 0]}
+body:
+  - shape: shell
+    radius: 0.84
+    innerScale: 0.86
+    rings: 8
+    segments: 12
+    bands: [metal, metal, metal, lip, metal, metal, metal, metal,
+            inside, inside, inside, inside, inside, inside, inside, inside, inside]
+    omit: {bands: [5, 6, 10, 11], every: 3, offset: 1}
+  - {shape: torus, radius: 0.145, tube: 0.041, at: [0, 1.005, 0], material: loop}
+  - {use: bow, at: [0, 0.78, 0]}
+clapper:
+  - {shape: sphere, radius: 0.22, at: [0, -0.38, 0], segments: 8, rings: 5, material: clapper}
+palette:
+  metal: [239, 181, 58]
+  lip: [255, 211, 91]
+  inside: [101, 64, 21]
+  clapper: [188, 115, 31]
+  stem: [126, 84, 38]
+  loop: [219, 158, 40]

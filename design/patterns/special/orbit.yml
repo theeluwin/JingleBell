@@ -1,0 +1,6 @@
+id: orbit
+name: 고리를 도는 가시공
+kind: orbit
+tell: 가시공을 뛰어넘거나 거리를 벌리세요
+cue: {shape: orbit, marks: 2, accent: '#bf263c'}
+rest: 500

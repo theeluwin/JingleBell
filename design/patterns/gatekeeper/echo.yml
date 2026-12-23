@@ -1,0 +1,20 @@
+id: echo
+name: 돌아오는 두 박자
+kind: normal
+tell: 두 박자 뒤에 공명하고 돌아온 음을 다시 받으세요
+cue: {shape: hook, marks: 3, accent: '#e8ae24', emblem: paired, motion: double, rays: 4}
+rest: 500
+directionCycle: [4, 4, 5, 4]
+
+events:
+  - {at: 1250, note: black, travel: 1050, count: 4}
+  - {at: 1800, note: black, travel: 1050, count: 4}
+  - {at: 2350, note: gold, travel: 1150, count: 5}
+  - {at: 3000, note: black, travel: 1050, count: 4}
+  - {at: 3550, note: black, travel: 1050, count: 4}
+  - {at: 4100, note: gold, travel: 1150, count: 4, offset: -0.48, target: invite}
+  - {at: 4700, note: black, travel: 1050, count: 5}
+  - {at: 5350, note: gold, travel: 1150, count: 4}
+  - {at: 5900, note: gold, travel: 950, count: 4, offset: 0.48, target: invite, optional: true}
+  - {at: 6550, note: black, travel: 1050, count: 4}
+  - {at: 7150, note: gold, travel: 1350, count: 5, style: return}

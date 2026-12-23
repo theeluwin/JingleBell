@@ -1,0 +1,16 @@
+id: star_choice
+name: 별 하나를 고르면
+kind: normal
+tell: 안전한 음을 받고 눈보라와 불꽃 뒤에 조율하세요
+cue: {shape: split, marks: 3, accent: '#e8ae24'}
+rest: 2300
+
+events:
+  - {at: 1800, note: gold, travel: 1150, count: 4, offset: -0.65, target: invite}
+  - {at: 1800, note: gold, travel: 1150, count: 4, offset: 0.65, target: invite, optional: true}
+  - {at: 1910, note: black, travel: 900, count: 4, authoredOffset: 0.65}
+  - {at: 2600, note: black, travel: 1050, count: 4}
+  - {at: 3400, note: gold, travel: 1150, count: 4, offset: 0.38, target: invite}
+  - {at: 4300, hazard: area}
+  - {at: 5500, hazard: ring}
+  - {at: 6300, note: gold, travel: 1000, count: 4, offset: -0.5, target: invite}

@@ -1,0 +1,27 @@
+id: mouse_shade
+name: 가시공과 불꽃 뒤의 눈덩이
+kind: normal
+tell: 가시공과 불꽃을 넘고 눈덩이에 숨으세요
+cue: {shape: orbit, marks: 3, accent: '#e8ae24', emblem: orbit-wheel, motion: orbit, family: spell, weight: 0.65, tones: [1, 1.25, 1.5, 2], beatGap: 0.1, rays: 6}
+rest: 500
+directionCycle: [6, 5, 6, 6]
+
+events:
+  - {at: 1200, note: black, travel: 1050, count: 6, style: curve, curve: -0.25}
+  - {at: 1850, note: gold, travel: 1150, count: 5}
+  - {at: 2300, hazard: orbit, duration: 3300, angularSpeed: 1.02, direction: 1, anchorOffset: -0.76}
+  - {at: 2620, hazard: orbit, minPhase: 2, duration: 2980, angularSpeed: 0.94, direction: -1, anchorOffset: 0.76}
+  - {at: 3000, note: black, travel: 1400, count: 6, style: return}
+  - {at: 3750, note: gold, travel: 1150, count: 6, offset: 0.5, target: invite, optional: true}
+  - {at: 4500, note: black, travel: 1300, count: 6, style: brake}
+  - {at: 4600, hazard: ring}
+  - {at: 5150, note: gold, travel: 1150, count: 5, optional: true}
+  - {at: 5900, note: black, travel: 1450, count: 6, style: boomerang, curve: 0.25}
+  - {at: 6600, note: gold, travel: 1150, count: 6, offset: -0.5, target: invite}
+  - {at: 7450, hazard: veil, duration: 3300, angularSpeed: 0.99, direction: -1, anchorOffset: 0.65}
+  - {at: 8100, note: seeker, travel: 1100, count: 2, homingTurnRate: 2.8, routeDirections: 2}
+  - {at: 8750, note: black, travel: 1050, count: 5, style: curve, curve: 0.3}
+  - {at: 9450, note: gold, travel: 1150, count: 6, optional: true}
+  - {at: 10100, note: black, travel: 1400, count: 6, style: return}
+  - {at: 10800, note: gold, travel: 1150, count: 6, offset: 0.5, target: invite, optional: true}
+  - {at: 11800, note: gold, travel: 1150, count: 5}

@@ -1,0 +1,13 @@
+# design/bosses/aurora.yml · campaign.yml의 stages에 추가
+id: aurora
+name: 오로라 종
+description: 두 번 피하고 세 번째 황금 음표에 공명하세요
+bellType: jingle
+target: 75
+decay: 1.5
+breakThreshold: 3
+breakMultiplier: 1.9
+breakDuration: 180f
+phases:
+  - {mode: sequence, pool: [north, pair]}
+  - {mode: full, opener: north, pool: [north, sweep]}

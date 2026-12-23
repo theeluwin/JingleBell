@@ -1,0 +1,25 @@
+id: ribbon_volley
+name: 붉은 매듭과 불꽃의 연격
+kind: normal
+tell: 두 번 피하고 공명한 뒤 불꽃을 넘으세요
+cue: {shape: hook, marks: 3, accent: '#e8ae24', emblem: question, motion: lean, family: blade, weight: 0.85, beatGap: 0.067, rays: 5}
+rest: 180
+directionCycle: [5, 5, 6, 5]
+
+events:
+  - {at: 1200, note: black, travel: 800, count: 5, weight: 0.8}
+  - {at: 1550, note: black, travel: 1000, count: 5, style: curve, curve: 0.34, weight: 0.8}
+  - {at: 2250, note: gold, travel: 1150, count: 6}
+  - {at: 3000, hazard: ring}
+  - {at: 3700, note: seeker, travel: 1100, count: 3, homingTurnRate: 3.2, routeDirections: 3}
+  - {at: 4350, note: black, travel: 1482, count: 5, style: return, weight: 0.8}
+  - {at: 5100, note: gold, travel: 1150, count: 5, offset: -0.5, target: invite, optional: true}
+  - {at: 5850, note: black, travel: 1056, count: 6, style: brake, weight: 0.8}
+  - {at: 6550, note: gold, travel: 1035, count: 5}
+  - {at: 7350, hazard: area}
+  - {at: 8100, note: black, travel: 1400, count: 5, style: boomerang, curve: 0.24, weight: 0.8}
+  - {at: 8800, note: gold, travel: 1150, count: 5, offset: 0.5, target: invite}
+  - {at: 9650, hazard: ring}
+  - {at: 10200, note: arc, travel: 1200, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 10600, note: black, travel: 1000, count: 5, style: curve, curve: -0.34, weight: 0.8}
+  - {at: 11400, note: gold, travel: 1150, count: 5}

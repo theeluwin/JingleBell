@@ -1,0 +1,13 @@
+id: tutorial_resonate
+name: 고양이 방울의 대답
+kind: normal
+tell: ''
+cue: {shape: paired, marks: 2, accent: '#e8ae24', emblem: paired, motion: double, rays: 3}
+rest: 1250
+directionCycle: [3]
+
+events:
+  - {at: 1650, note: gold, travel: 1350, count: 3, offset: 0.38, target: invite}
+  - {at: 3350, note: gold, travel: 1350, count: 3, offset: 0.38, target: invite}
+  - {at: 5350, note: gold, travel: 1400, count: 3, offset: -0.38, target: invite}
+  - {at: 7050, note: gold, travel: 1400, count: 3, offset: 0.38, target: invite}

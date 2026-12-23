@@ -1,0 +1,19 @@
+id: spiral
+name: 서로 반대로 감기는 은빛 쌍
+kind: normal
+tell: 반대로 휘는 두 음을 피하고 돌아오는 음을 받으세요
+cue: {shape: spiral, marks: 2, accent: '#e8ae24', emblem: curved-arcs, motion: lean, family: duet, weight: 0.9, tones: [0.82, 1.12], beatGap: 0, rays: 4}
+rest: 450
+directionCycle: [4]
+
+events:
+  - {at: 1250, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 1900, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 1}
+  - {at: 2550, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.3, spokeCount: 4, voice: both, weight: 0.9, pairCurve: 0.26, authoredOffset: 0}
+  - {at: 3200, note: gold, travel: 1081, count: 4, offset: -0.5, style: curve, curve: -0.22, target: invite, weight: 0.9, voice: 1}
+  - {at: 3850, note: pairBlack, travel: 1175, count: 2, style: curve, curve: 0, spread: 0.16, spokeCount: 4, voice: both, weight: 0.9, pairCurve: -0.3, authoredOffset: 0}
+  - {at: 4550, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 1}
+  - {at: 5200, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 5950, note: gold, travel: 1457, count: 4, offset: 0.5, style: boomerang, curve: -0.2, target: invite, weight: 0.9, voice: 1}
+  - {at: 6700, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.28, spokeCount: 4, voice: both, weight: 0.9, aimOffset: 0.14, pairCurve: 0.25, offset: 0.14, authoredOffset: 0}
+  - {at: 7350, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 1}

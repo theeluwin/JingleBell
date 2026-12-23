@@ -1,0 +1,32 @@
+id: pizza_cross
+name: 가시공과 송곳 사이의 다섯 박자
+kind: normal
+tell: 가시공을 넘고 송곳의 경로를 비우세요
+cue: {shape: spikes, marks: 3, accent: '#e8ae24', emblem: alternating, motion: alternate, family: warden, weight: 1.25, beatGap: 0.105, rays: 6}
+rest: 420
+directionCycle: [6, 7, 7, 6]
+
+events:
+  - {at: 1200, note: black, travel: 966, count: 6, style: curve, curve: 0.3}
+  - {at: 1850, note: gold, travel: 1150, count: 7}
+  - {at: 2200, hazard: orbit, duration: 3400, reverseAt: 1550, reverseTell: 300, reversePause: 140, reverseSpeedScale: 1.12, angularSpeed: 1.05, direction: 1, anchorOffset: -0.7}
+  - {at: 2900, note: black, travel: 1494, count: 7, style: return}
+  - {at: 3550, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 3650, note: gold, travel: 1035, count: 6, offset: -0.5, target: invite, optional: true}
+  - {at: 4350, note: black, travel: 972, count: 6, style: brake}
+  - {at: 4900, hazard: ring}
+  - {at: 5100, note: gold, travel: 1150, count: 7, offset: 0.5, target: invite, optional: true}
+  - {at: 5850, note: black, travel: 950, count: 7, style: boomerang, curve: 0.28, castWith: ring}
+  - {at: 6600, note: gold, travel: 1150, count: 6}
+  - {at: 7450, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 8300, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 8500, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 8700, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 8900, note: burst, travel: 552, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 9800, note: gold, travel: 1150, count: 6, offset: -0.5, target: invite}
+  - {at: 10800, hazard: spikes, tellDuration: 1400, duration: 300, arms: 4, phaseArms: [4, 6, 6]}
+  - {at: 10950, note: black, travel: 730, count: 5, routeDirections: 5, crystalCadence: true}
+  - {at: 11270, note: black, travel: 730, count: 5, routeDirections: 5, crystalCadence: true}
+  - {at: 11960, note: gold, travel: 860, count: 6, crystalCadence: true}
+  - {at: 12610, note: black, travel: 820, count: 6, style: brake, routeDirections: 6, crystalCadence: true}
+  - {at: 13310, note: gold, travel: 920, count: 7, offset: -0.5, target: invite, crystalCadence: true}

@@ -1,0 +1,50 @@
+# shell 위치와 크기를 슬롯 표면에도 그대로 적용한다.
+size: 0.255
+instances:
+  - {at: [0, -0.08, 0]}
+body:
+  - &shell {shape: sphere, radius: 0.61, scale: [1.06, 0.78, 0.90], at: [0, -0.29, 0], segments: 12, rings: 8, material: metal}
+  - shape: mirrored
+    vertices:
+      - [0.20, -0.015, 0.30]
+      - [0.57, -0.19, 0.14]
+      - [0.49, 0.50, 0.10]
+      - [0.33, -0.05, -0.14]
+      - [0.29, 0.025, 0.301]
+      - [0.48, -0.050, 0.222]
+      - [0.47, 0.34, 0.161]
+    faces: [[0, 1, 2, metal], [0, 2, 3, lip], [1, 3, 2, metal], [0, 3, 1, metal], [4, 5, 6, ear]]
+  - shape: slot
+    surface: *shell
+    relief: 0.014
+    segments: 12
+    slit: [-0.555, 0.0925, -0.284, -0.326]
+    neck: [[-0.021, -0.305], [0.021, -0.305], [0.023, -0.53], [-0.023, -0.53]]
+    hole: [0, -0.55, 0.105, 0.087]
+    material: slot
+  - shape: collar
+    at: [0, 0.86, -0.12]
+    segments: 12
+    outer: [0.71, 0.29]
+    inner: [0.58, 0.17]
+    depth: [0.045, -0.055]
+    front: collar
+    back: collarDark
+  - {shape: box, halfSize: [0.13, 0.10, 0.045], at: [0.46, 1.035, -0.055], material: lip}
+  - {shape: box, halfSize: [0.074, 0.052, 0.05], at: [0.46, 1.035, -0.005], material: collar}
+  - {shape: box, halfSize: [0.012, 0.088, 0.014], at: [0.46, 1.035, 0.055], material: loop}
+  - {shape: torus, radius: 0.112, tube: 0.036, at: [0, 0.49, 0], material: loop}
+clapper:
+  - {shape: sphere, radius: 0.15, at: [0, -0.47, 0], segments: 8, rings: 5, material: clapper}
+palette:
+  metal: [204, 220, 223]
+  lip: [248, 250, 247]
+  inside: [63, 80, 84]
+  clapper: [164, 184, 189]
+  stem: [126, 145, 149]
+  loop: [225, 235, 235]
+  collar: [210, 59, 61]
+  collarDark: [145, 35, 42]
+  ear: [226, 145, 140]
+  enamel: [250, 243, 220]
+  slot: [35, 44, 48]

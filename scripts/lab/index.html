@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>징글벨 · 패턴 연습실</title>
+  <link rel="stylesheet" href="/font.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f2f4f7;
+      color: #172e3e;
+      font:
+        16px/1.55 'Pretendard Variable',
+        system-ui,
+        sans-serif;
+      word-break: keep-all;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      max-width: 1150px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    section,
+    aside {
+      border: 1px solid #dce2e8;
+      border-radius: 20px;
+      background: white;
+      padding: 22px;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: min(70vh, 65vw);
+      touch-action: none;
+    }
+    nav,
+    footer {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+    nav {
+      padding-top: 14px;
+    }
+    button,
+    input,
+    select {
+      font: inherit;
+      color: inherit;
+      padding: 9px 10px;
+      border: 1px solid #cbd5df;
+      border-radius: 10px;
+      background: white;
+      min-width: 0;
+    }
+    button {
+      cursor: pointer;
+      font-weight: 650;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    button:active,
+    button.pressed,
+    button#restart {
+      background: #175e52;
+      color: #fff;
+    }
+    nav button {
+      width: 14%;
+      min-width: 35px;
+    }
+    nav #action {
+      width: 35%;
+      background: #fbecb5;
+      color: #614807;
+    }
+    nav #action.pressed {
+      background: #8e6613;
+      color: white;
+    }
+    h1 {
+      font-size: 25px;
+      line-height: 1.25;
+      letter-spacing: -0.04em;
+      margin: 0.3em 0 0.9em;
+    }
+    strong {
+      font-size: 14px;
+      letter-spacing: 0.06em;
+      color: #187766;
+    }
+    label {
+      display: grid;
+      gap: 4px;
+      font-size: 14px;
+      margin: 10px 0;
+    }
+    footer button {
+      flex: 1;
+      padding: 9px 4px;
+      font-size: 14px;
+    }
+    output {
+      display: block;
+      font-variant-numeric: tabular-nums;
+      padding-top: 16px;
+      min-height: 68px;
+    }
+    p {
+      font-size: 14px;
+      margin: 12px 0 0;
+      color: #506171;
+    }
+    @media (max-width: 790px) {
+      main {
+        display: flex;
+        flex-direction: column;
+        padding: 8px;
+        gap: 8px;
+      }
+      section,
+      aside {
+        width: 100%;
+        padding: 13px;
+      }
+      canvas {
+        height: min(51vh, 103vw);
+      }
+      h1 {
+        font-size: 21px;
+        margin-bottom: 0.4em;
+      }
+      form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 10px;
+      }
+      label {
+        min-width: 0;
+      }
+      nav {
+        padding: 0;
+      }
+    }
+  </style>
+  <main>
+    <section>
+      <canvas aria-label="전투 미리보기" id="arena"></canvas>
+      <nav>
+        <button id="left">←</button><button id="jump">↑</button><button id="action">공명 · 조율</button
+        ><button id="hide">↓</button><button id="right">→</button>
+      </nav>
+    </section>
+    <aside>
+      <strong>JINGLE BELL / LOCAL</strong>
+      <h1>패턴 연습실</h1>
+      <form onsubmit="return false">
+        <label>보스<select id="boss"></select></label>
+        <label>페이즈<select id="phase"></select></label>
+        <label>패턴<select id="pattern"></select></label>
+        <label>시드<input id="seed" type="number" min="1" max="4294967295" value="1" /></label>
+      </form>
+      <footer>
+        <button id="restart">다시 시작</button><button id="pause">정지</button
+        ><button id="step">1프레임</button>
+      </footer>
+      <output id="status"></output>
+      <p id="tell"></p>
+      <p>방향키로 이동·점프·숨기, 스페이스로 공명·조율.</p>
+      <p>연습 기록은 저장하지 않습니다. YAML 변경 후 새로고침하세요.</p>
+    </aside>
+  </main>
+  <script type="module" src="/lab/lab.js"></script>
+</html>

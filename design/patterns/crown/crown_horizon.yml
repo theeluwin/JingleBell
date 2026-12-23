@@ -1,0 +1,37 @@
+id: crown_horizon
+name: 안팎의 연사와 왕관의 빛
+kind: normal
+tell: 캔디와 연사를 피하고 불꽃 뒤에 숨으세요
+cue: {shape: incoming, marks: 4, accent: '#e8ae24', emblem: incoming-three, motion: fall, family: horizon, weight: 1.1, tones: [0.75, 1.5, 0.94, 1.88], beatGap: 0.13, rays: 8}
+rest: 420
+directionCycle: [8, 7, 6, 7]
+horizon: true
+
+events:
+  - {at: 1150, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1370, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1590, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 1810, note: burst, travel: 600, count: 4, routeDirections: 4, weight: 1.1}
+  - {at: 2550, note: gold, travel: 1150, count: 8}
+  - {at: 3250, note: black, travel: 1624, count: 7, style: boomerang, curve: 0.28}
+  - {at: 3900, hazard: laser, tellDuration: 1050, duration: 170, arms: 4}
+  - {at: 4650, note: black, travel: 1188, count: 6, style: return}
+  - {at: 5350, note: gold, travel: 1035, count: 7, offset: 0.5, target: invite}
+  - {at: 6150, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 6370, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 6590, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 6810, note: burst, travel: 600, count: 5, routeDirections: 5, weight: 1.1}
+  - {at: 7600, note: gold, travel: 1150, count: 8}
+  - {at: 8400, hazard: ring}
+  - {at: 9150, note: black, travel: 750, count: 7, style: curve, curve: -0.32, castWith: ring}
+  - {at: 9900, note: gold, travel: 1400, count: 6, offset: -0.5, style: brake, target: invite}
+  - {at: 10700, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 10920, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 11140, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 11360, note: burst, travel: 600, count: 6, routeDirections: 6, weight: 1.1}
+  - {at: 12150, note: gold, travel: 1150, count: 7}
+  - {at: 12850, hazard: laser, tellDuration: 1050, duration: 170, arms: 5}
+  - {at: 13425, note: arc, travel: 1525, count: 1, style: straight, target: fixed, arcHalfAngle: 1.5707963267948966, weight: 2.1, routeDirections: 1, fixedAimAngle: 3.141592653589793, pairCurve: 0}
+  - {at: 14300, note: gold, travel: 1150, count: 7, offset: 0.5, target: invite, optional: true}
+  - {at: 15025, note: arc, travel: 1525, count: 1, style: straight, target: fixed, arcHalfAngle: 1.5707963267948966, weight: 2.1, routeDirections: 1, fixedAimAngle: 0, pairCurve: 0}
+  - {at: 15100, hazard: area}

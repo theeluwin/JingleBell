@@ -1,0 +1,19 @@
+id: shutter
+name: 쌍으로 여닫는 은종
+kind: normal
+tell: 좁게 닿는 두 음 뒤에 한 박자 늦게 공명하세요
+cue: {shape: shutter, marks: 2, accent: '#e8ae24', emblem: alternating, motion: alternate, family: duet, weight: 0.9, tones: [0.82, 1.12], beatGap: 0, rays: 4}
+rest: 500
+directionCycle: [4, 4, 4, 3]
+
+events:
+  - {at: 1300, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.28, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 1950, note: gold, travel: 1081, count: 4, offset: 0.5, target: invite, weight: 0.9, voice: 1}
+  - {at: 2600, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.16, spokeCount: 4, voice: both, weight: 0.9, pairCurve: -0.24, authoredOffset: 0}
+  - {at: 3250, note: gold, travel: 1081, count: 3, weight: 0.9, voice: 1}
+  - {at: 3900, note: pairBlack, travel: 1081, count: 2, style: curve, curve: 0, spread: 0.32, spokeCount: 4, voice: both, weight: 0.9, pairCurve: 0.26, authoredOffset: 0}
+  - {at: 4600, note: gold, travel: 1081, count: 4, offset: -0.5, style: curve, curve: -0.18, target: invite, weight: 0.9, voice: 1}
+  - {at: 5250, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 6000, note: gold, travel: 1316, count: 3, style: brake, weight: 0.9, voice: 1}
+  - {at: 6650, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.18, spokeCount: 4, voice: both, weight: 0.9, aimOffset: -0.09, pairCurve: -0.22, offset: -0.09, authoredOffset: 0}
+  - {at: 7350, note: gold, travel: 1081, count: 4, offset: 0.5, target: invite, weight: 0.9, voice: 1}

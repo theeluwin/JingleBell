@@ -1,0 +1,138 @@
+# 주파수 Hz, 시간 초, gain 선형, pan −1(왼쪽)~1(오른쪽).
+mix:
+  master: 0.38
+  compressor: {threshold: -18, knee: 12, ratio: 3, attack: 0.004, release: 0.14}
+  duck: {bell: 0.48, tune: 0.28, pressure: 0.6}
+
+# bellType별 음색. 기존 음색은 ID로 참조.
+bells:
+  cat:
+    base: 1046
+    ratios: [1, 2.71, 4.11, 5.44]
+    weights: [1, 0.28, 0.12, 0.06]
+    tail: 0.48
+    attack: 0.003
+    launchTail: 0.74
+  jingle:
+    base: 830
+    ratios: [1, 2.73, 4.09, 5.38]
+    weights: [1, 0.46, 0.26, 0.14]
+    tail: 0.72
+    attack: 0.003
+    launchTail: 0.74
+    extras:
+      - {ratio: 3.08, tail: 0.13, fullOnly: true, weight: 0.085, attack: 0.004}
+  twin:
+    base: 525
+    ratios: [1, 2.34, 3.9, 5.18]
+    weights: [1, 0.42, 0.2, 0.11]
+    tail: 1.12
+    attack: 0.004
+    launchTail: 0.74
+    catchGain: 0.7
+    catchDuck: 0.14
+    extras:
+      - {ratio: 1.195, tailScale: 0.78, weight: 0.48, delay: 0.017, pan: 0.18, attack: 0.004, paired: true}
+      - {ratio: 2.67, tailScale: 0.38, weight: 0.12, delay: 0.017, pan: 0.18, attack: 0.004, paired: true}
+  grand:
+    base: 245
+    ratios: [1, 2.01, 2.77, 4.09, 5.43]
+    weights: [1, 0.52, 0.34, 0.18, 0.09]
+    tail: 2.12
+    attack: 0.008
+    launchTail: 1
+    extras:
+      - {ratio: 0.5, tail: 0.44, shortTail: 0.15, wave: triangle, weight: 0.2, attack: 0.008}
+  ribbon:
+    base: 650
+    ratios: [1, 2.62, 4.14, 5.51]
+    weights: [1, 0.48, 0.29, 0.13]
+    tail: 0.78
+    attack: 0.002
+    launchTail: 0.74
+  chime:
+    base: 720
+    ratios: [1, 2.76, 3.94, 5.65]
+    weights: [1, 0.44, 0.26, 0.16]
+    tail: 1.68
+    attack: 0.005
+    launchTail: 0.74
+  cowbell:
+    base: 987.77
+    ratios: [1, 2.01, 2.756, 4.14]
+    weights: [0.9, 0.42, 0.23, 0.1]
+    tail: 1.9
+    attack: 0.0026
+    launchTail: 1
+  crown:
+    base: 392
+    ratios: [1, 2.01, 3.02, 4.06, 5.41, 6.81]
+    weights: [1, 0.54, 0.31, 0.22, 0.12, 0.07]
+    tail: 2.2
+    attack: 0.006
+    launchTail: 0.74
+    extras:
+      - {ratio: 0.5, tailScale: 0.65, weight: 0.14, attack: 0.01}
+      - {ratio: 1.5, tailScale: 0.7, weight: 0.16, attack: 0.009}
+
+materials:
+  arc: {base: 174.61, ratios: [1, 2.01, 2.76, 4.08, 5.4], weights: [1, 0.43, 0.24, 0.12, 0.055], tail: 2.8, attack: 0.012}
+  area: {base: 196, ratios: [1, 2.03, 2.74, 4.12], weights: [1, 0.42, 0.22, 0.09], tail: 1.7, attack: 0.01}
+  ring: {base: 261.63, ratios: [1, 2, 2.77, 4.12], weights: [1, 0.41, 0.24, 0.1], tail: 1.4, attack: 0.008}
+  orbit: {base: 740, ratios: [1, 2.73, 4.08, 5.6], weights: [1, 0.35, 0.17, 0.06], tail: 1.2, attack: 0.006}
+  veil: {base: 440, ratios: [1, 2.01, 3.03, 4.16], weights: [1, 0.3, 0.13, 0.05], tail: 1.1, attack: 0.024}
+  pizza: {base: 587.33, ratios: [1, 2.68, 5.08], weights: [1, 0.46, 0.19], decays: [1, 0.44, 0.18], tail: 1.8, attack: 0.0016, bus: main}
+  echo: {base: 293.66, ratios: [1, 2.76, 4.09], weights: [1, 0.26, 0.08], tail: 0.45, attack: 0.012}
+  bridge: {base: 783.99, ratios: [1, 2.01, 2.76, 4.12], weights: [1, 0.28, 0.12, 0.05], tail: 1, attack: 0.01}
+  candy: {base: 880, ratios: [1, 2.72, 4.12], weights: [1, 0.25, 0.08], tail: 0.34, attack: 0.004}
+  pressure: {base: 349.23, ratios: [1, 2.01, 2.76, 4.12], weights: [1, 0.35, 0.16, 0.06], tail: 0.7, attack: 0.012}
+  reply: {base: 1174.66, ratios: [1, 1.997, 2.756, 4.12], weights: [1, 0.59, 0.5, 0.18], tail: 0.62, attack: 0.0012, bus: main}
+  shatter: {base: 1174.66, ratios: [1, 2.72, 4.12], weights: [1, 0.28, 0.07], tail: 0.35, attack: 0.004}
+  soft: {base: 392, ratios: [1, 2.01, 2.76, 4.12], weights: [1, 0.3, 0.14, 0.05], tail: 0.75, attack: 0.012}
+
+notePitch: {straight: 1, split: 1, curve: 1.125, brake: 0.875, return: 0.9375, boomerang: 1.0625, orbit: 0.9, homing: 1.25}
+goldPitch: 1.5
+launch: {normal: 0.062, gold: 0.085, preview: 0.035}
+
+contact:
+  attempt: {gain: 0.015, pitch: 1.5, tail: 0.075}
+  catch: {hz: 1568, gain: 0.16, tail: 0.58, duck: 0.2}
+  finalCatch: {tail: 0.32, scale: 0.58, duck: 0.12}
+  return: {gain: 0.248, hz: 1174.66, chimeGain: 0.128, tail: 0.9}
+  hurt: {hz: 2093, gain: 0.168, tail: 0.215, duck: 0.28}
+  break: {gain: 0.19, pitch: 0.75, tailScale: 1.15}
+  clean: {ratios: [1, 1.997, 2.756, 4.12], weights: [1, 0.32, 0.18, 0.07]}
+  rough: {ratios: [1, 1.059, 2.62, 3.87], weights: [1, 0.48, 0.2, 0.08]}
+
+sustain:
+  tune: [0.47, 0.31, 0.17]
+  power: [0.18, 0.44, 0.38]
+  pressure: [0.48, 0.28, 0.16]
+  boost: 1.25
+electric:
+  warning: {rate: 0.89, gain: 0.066}
+  field: {rate: 1, gain: 0.119}
+  shock: {rate: 1.1875, gain: 0.157}
+laser: {warningHz: 392, lockHz: 784, fireHz: 554.37, endRatio: 0.45, semitones: 1}
+
+warning:
+  - {gain: 0.074, pitch: 0.75, tail: 0.5}
+  - {gain: 0.09, pitch: 0.875, tail: 0.46}
+  - {gain: 0.108, pitch: 1, tail: 0.4}
+glacier:
+  - {hz: 880, gain: 0.039, tail: 0.48, pan: -0.14}
+  - {hz: 1318.51, gain: 0.048, tail: 0.63, pan: 0.18}
+  - {hz: 1108.73, gain: 0.054, tail: 0.82, pan: -0.07}
+  - {hz: 587.33, gain: 0.108, tail: 1.8, pan: 0}
+
+item:
+  - {hz: 1318.51, delay: 0, tail: 0.64, gain: 0.106, pan: -0.18}
+  - {hz: 1046.5, delay: 0.13, tail: 0.69, gain: 0.11, pan: -0.09}
+  - {hz: 1567.98, delay: 0.26, tail: 0.76, gain: 0.107, pan: 0.09}
+  - {hz: 2093, delay: 0.42, tail: 1.24, gain: 0.11, pan: 0.18}
+
+victory:
+  - {hz: 587.33, tail: 0.82, gain: 0.072, delay: 0.08, pan: -0.1}
+  - {hz: 739.99, tail: 0.92, gain: 0.078, delay: 0.27, pan: 0.1}
+  - {hz: 880, tail: 1.08, gain: 0.088, delay: 0.46, pan: -0.1}
+  - {hz: 1174.66, tail: 1.72, gain: 0.12, delay: 0.7, pan: 0.1}

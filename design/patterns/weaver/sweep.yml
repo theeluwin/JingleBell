@@ -1,0 +1,19 @@
+id: sweep
+name: 벌어졌다 모이는 은빛 쌍
+kind: normal
+tell: 두 음이 벌어지면 황금 음표를 찾으세요
+cue: {shape: sweep, marks: 2, accent: '#e8ae24', emblem: paired, motion: double, family: duet, weight: 0.9, tones: [0.82, 1.12], beatGap: 0, rays: 3}
+rest: 450
+directionCycle: [3, 4, 4, 3]
+
+events:
+  - {at: 1300, note: pairBlack, travel: 1105, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 3, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 1950, note: gold, travel: 973, count: 4, weight: 0.9, voice: 1}
+  - {at: 2600, note: pairBlack, travel: 869, count: 2, style: curve, curve: 0, spread: 0.26, spokeCount: 4, voice: both, weight: 0.9, pairCurve: 0.22, authoredOffset: 0}
+  - {at: 3250, note: gold, travel: 1081, count: 3, offset: -0.5, style: curve, curve: -0.2, target: invite, weight: 0.9, voice: 1}
+  - {at: 3900, note: pairBlack, travel: 1081, count: 2, style: curve, curve: 0.18, spread: 0.12, spokeCount: 3, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 4600, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 1}
+  - {at: 5250, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.18, spokeCount: 4, voice: both, weight: 0.9, pairCurve: -0.26, authoredOffset: 0}
+  - {at: 5900, note: gold, travel: 1081, count: 3, offset: 0.5, target: invite, weight: 0.9, voice: 1}
+  - {at: 6550, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.3, spokeCount: 3, voice: both, weight: 0.9, aimOffset: 0.15, pairCurve: 0.24, offset: 0.15, authoredOffset: 0}
+  - {at: 7250, note: gold, travel: 1081, count: 4, weight: 0.9, voice: 1}

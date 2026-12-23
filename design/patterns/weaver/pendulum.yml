@@ -1,0 +1,19 @@
+id: pendulum
+name: 함께 멈추는 두 종
+kind: normal
+tell: 반대로 휘는 음을 피하고 돌아오는 음을 받으세요
+cue: {shape: pendulum, marks: 2, accent: '#e8ae24', emblem: paired, motion: swing, family: duet, weight: 0.9, tones: [0.82, 1.12], beatGap: 0, rays: 4}
+rest: 500
+directionCycle: [4, 3, 4, 4]
+
+events:
+  - {at: 1300, note: pairBlack, travel: 987, count: 2, style: straight, curve: 0, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 2050, note: gold, travel: 1316, count: 3, style: brake, weight: 0.9, voice: 1}
+  - {at: 2750, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.24, spokeCount: 4, voice: both, weight: 0.9, pairCurve: 0.22, authoredOffset: 0}
+  - {at: 3500, note: gold, travel: 1316, count: 4, offset: -0.5, style: brake, target: invite, weight: 0.9, voice: 1}
+  - {at: 4200, note: pairBlack, travel: 1081, count: 2, style: curve, curve: 0, spread: 0.18, spokeCount: 4, voice: both, weight: 0.9, pairCurve: -0.25, authoredOffset: 0}
+  - {at: 4900, note: gold, travel: 1081, count: 3, weight: 0.9, voice: 1}
+  - {at: 5550, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0.2, spread: 0.12, spokeCount: 4, voice: both, weight: 0.9, authoredOffset: 0}
+  - {at: 6350, note: gold, travel: 1504, count: 4, offset: 0.5, style: boomerang, curve: 0.18, target: invite, weight: 0.9, voice: 1}
+  - {at: 7100, note: pairBlack, travel: 987, count: 2, style: curve, curve: 0, spread: 0.28, spokeCount: 4, voice: both, weight: 0.9, aimOffset: -0.14, pairCurve: 0.24, offset: -0.14, authoredOffset: 0}
+  - {at: 7800, note: gold, travel: 1081, count: 3, weight: 0.9, voice: 1}

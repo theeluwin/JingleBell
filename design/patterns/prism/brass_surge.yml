@@ -1,0 +1,20 @@
+id: brass_surge
+name: 세 번 이어지는 음파
+kind: normal
+tell: 눈보라 뒤에 세 번 겨누는 음파를 피하세요
+cue: {shape: iris, marks: 3, accent: '#e8ae24', emblem: fan, motion: lean, family: great, weight: 1.55, tones: [0.56, 0.7, 0.52], beatGap: 0.19, rays: 5}
+rest: 550
+directionCycle: [5, 6, 5, 5]
+
+events:
+  - {at: 1450, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 2200, note: gold, travel: 1650, count: 6, offset: 0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 3050, hazard: area}
+  - {at: 5650, note: arc, travel: 1750, count: 1, style: straight, target: track, arcHalfAngle: 1.0471975511965976, weight: 2.1, routeDirections: 1, pairCurve: 0}
+  - {at: 7750, note: arc, travel: 1750, count: 1, style: straight, target: track, arcHalfAngle: 1.0471975511965976, weight: 2.1, routeDirections: 1, pairCurve: 0}
+  - {at: 9850, note: arc, travel: 1750, count: 1, style: straight, target: track, arcHalfAngle: 1.0471975511965976, weight: 2.1, routeDirections: 1, pairCurve: 0}
+  - {at: 11000, note: gold, travel: 1650, count: 6, style: brake, radius: 0.034, weight: 1.45}
+  - {at: 11750, note: black, travel: 1500, count: 5, style: return, radius: 0.038, weight: 1.55}
+  - {at: 12400, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 13150, note: gold, travel: 1650, count: 5, offset: -0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 13950, hazard: area}

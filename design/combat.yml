@@ -1,0 +1,91 @@
+# 시간은 ms 또는 60 Hz 프레임(10f). 회복 ≥ 공명 + 유예 + 90 ms.
+movement:
+  life: 6
+  ringRadius: 1
+  normalRadius: 0.975
+  normalHitRadius: 0.06
+  hiddenRadius: 1.035
+  hiddenHitRadius: 0.025
+  bulletRadius: 0.025
+  moveSpeed: 1.7
+parry:
+  parryWindow: 220  # 13.2f
+  lateParryWindow: 70  # 4.2f
+  parryRecovery: 390
+  parrySuccessRecovery: 55
+  parryPlant: 90
+  parryLateralReach: 0.05
+  followThrough: 18
+defense:
+  jumpDuration: 570
+  jumpDepth: 0.23
+  jumpLiftPower: 0.6
+  ringDangerDuration: 90
+  hideDuration: 125
+  hurtGrace: 650
+  hurtStun: 140
+  shockDuration: 480
+  reactionEarlyGrace: 110
+  reactionLateGrace: 120
+tuning:
+  actionHoldDelay: 250
+  tuneWarmup: 650
+  echoWarmup: 110
+  tuneRamp: 900
+  tuneLow: 3
+  tuneHigh: 7
+  tuneKick: 1.8
+  moveLock: 110
+  echoDuration: 1600
+  echoBoostDuration: 900
+  echoBoost: 2.2
+  parryGain: 8
+  interceptGain: 11
+  pressureGain: 12
+  decayDelay: 1000
+  settleRatio: 0.6
+  settleCap: 1
+phases:
+  phaseTransition: 1800
+  phaseCount: 2
+  completionDuration: 2800
+  crownTransition: 2600
+breaks:
+  breakDuration: 2100
+  breakDecayDelay: 6000
+  pressureBuildMs: 1600
+  pressureGrace: 2600
+  pressureDecay: 0.16
+  unpreparedBreak: 2100
+  preparedBreak: 2600
+freeze:
+  hitStopParry: 14
+  hitStopTwin: 10
+  hitStopReply: 12
+  hitStopFinal: 22
+  hitStopHurt: 52
+hazards:
+  orbitNoteDuration: 600
+  fieldTell: 900
+  fieldDuration: 6450
+  fieldShockDuration: 960
+  crystalStopRadius: 0.51
+  crystalHalfWidth: 0.092
+  crystalArms:
+  - 4
+  - 6
+  - 6
+  crystalDuration: 300
+  crystalFade: 80
+  maxHomingNotes: 3
+  soloClearance: 250
+telegraph:
+  aimLead: 460
+  targetLead: 700
+  trackLock: 220
+  inviteLock: 700
+  firstPatternDelay: 1400
+  candyDelay: 850
+  launchCue: 600
+  pagePreview: 650
+  strikeTail: 140

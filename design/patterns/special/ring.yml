@@ -1,0 +1,6 @@
+id: ring
+name: 고리의 불꽃
+kind: ring
+tell: 두 번 빛나면 불꽃을 뛰어넘으세요
+cue: {shape: ring, marks: 2, accent: '#ff7b82'}
+rest: 500

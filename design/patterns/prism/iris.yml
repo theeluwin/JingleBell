@@ -1,0 +1,20 @@
+id: iris
+name: 두 번의 음파와 눈보라
+kind: normal
+tell: 음파 두 번 뒤에 공명하고 눈보라에 숨으세요
+cue: {shape: iris, marks: 3, accent: '#e8ae24', emblem: fan, motion: lean, family: great, weight: 1.55, tones: [0.56, 0.7, 0.52], beatGap: 0.19, rays: 5}
+rest: 550
+directionCycle: [5, 5, 5, 6]
+
+events:
+  - {at: 1350, note: arc, travel: 1300, count: 1, style: brake, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 1900, note: arc, travel: 1050, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 2700, note: gold, travel: 1650, count: 5, style: brake, radius: 0.034, weight: 1.45}
+  - {at: 3500, hazard: area}
+  - {at: 4200, note: arc, travel: 1150, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 4750, note: arc, travel: 1300, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 5550, note: gold, travel: 1650, count: 5, offset: -0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 6250, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 6950, note: gold, travel: 1750, count: 6, style: return, radius: 0.034, weight: 1.45}
+  - {at: 7650, note: arc, travel: 1150, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 8500, note: gold, travel: 1700, count: 5, offset: 0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}

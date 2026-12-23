@@ -1,0 +1,15 @@
+id: laser
+name: 별에서 쏟아지는 섬광
+kind: laser
+tell: 별이 조준을 멈추면 선을 벗어나세요
+cue: {shape: laser, marks: 3, accent: '#e94b46'}
+mode: pulse
+tellDuration: 1050
+duration: 170
+arms: 4
+angularSpeed: 0
+startOffset: 0
+beamHalfWidth: 0.034
+innerRadius: 0.2
+outerRadius: 1.2
+rest: 450

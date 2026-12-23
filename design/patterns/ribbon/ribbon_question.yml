@@ -1,0 +1,25 @@
+id: ribbon_question
+name: 멈췄다 되돌아오는 리본
+kind: normal
+tell: 불꽃을 넘고 추적음을 피해 눈보라에 숨으세요
+cue: {shape: hook, marks: 3, accent: '#e8ae24', emblem: question, motion: choice, tones: [0.7, 1.18, 0.82], beatGap: 0.067, family: blade, weight: 0.85, rays: 5}
+rest: 180
+directionCycle: [5, 6, 5, 5]
+
+events:
+  - {at: 1200, note: black, travel: 1150, count: 5, style: brake, weight: 0.8}
+  - {at: 1600, note: black, travel: 1400, count: 6, style: return, weight: 0.8}
+  - {at: 2300, note: gold, travel: 1400, count: 5, offset: 0.5, style: brake, target: invite}
+  - {at: 2900, hazard: ring}
+  - {at: 3550, note: seeker, travel: 1100, count: 2, homingTurnRate: 3, routeDirections: 2}
+  - {at: 4100, note: black, travel: 800, count: 5, style: curve, curve: 0.32, weight: 0.8}
+  - {at: 4800, note: gold, travel: 1150, count: 6, optional: true}
+  - {at: 5550, hazard: area}
+  - {at: 6250, note: glide, travel: 1300, count: 2, orbitDuration: 600, orbitSpeed: 0.72, routeDirections: 2}
+  - {at: 7000, note: gold, travel: 1150, count: 5, offset: -0.5, target: invite}
+  - {at: 7650, note: black, travel: 800, count: 5, weight: 0.8}
+  - {at: 8000, note: black, travel: 1250, count: 6, style: return, weight: 0.8}
+  - {at: 8750, note: gold, travel: 1150, count: 5}
+  - {at: 9550, hazard: ring}
+  - {at: 10250, note: black, travel: 800, count: 5, style: curve, curve: -0.32, weight: 0.8}
+  - {at: 11000, note: gold, travel: 1450, count: 5, offset: 0.5, style: return, target: invite}

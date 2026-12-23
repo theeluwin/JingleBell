@@ -1,0 +1,20 @@
+id: spikes
+name: 바깥에서 찌르는 송곳
+tell: 얼음 결정이 보이면 빗금을 벗어나세요
+cue: {shape: spikes, marks: 2, accent: '#376cc5'}
+kind: spikes
+mode: thrust
+tellDuration: 1400
+duration: 300
+lockLead: 650
+arms: 4
+phaseArms: [4, 6, 6]
+angularSpeed: 0
+startOffset: 0
+baseRadius: 1.5
+baseHalfWidth: 0.092
+tipStartRadius: 1.12
+tipEndRadius: 0.51
+thrustDuration: 0
+retractDuration: 0
+rest: 450

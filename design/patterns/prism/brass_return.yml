@@ -1,0 +1,20 @@
+id: brass_return
+name: 세 번 울리는 무거운 종
+kind: normal
+tell: 되돌아오는 두 음을 피하고 마지막에 공명하세요
+cue: {shape: brake, marks: 3, accent: '#e8ae24', emblem: pause, motion: held, family: great, weight: 1.55, tones: [0.56, 0.7, 0.52], beatGap: 0.19, rays: 5}
+rest: 550
+directionCycle: [5, 5, 6, 5]
+
+events:
+  - {at: 1500, note: black, travel: 1450, count: 5, style: return, radius: 0.038, weight: 1.55}
+  - {at: 2050, note: black, travel: 1450, count: 5, style: return, radius: 0.038, weight: 1.55}
+  - {at: 2800, note: gold, travel: 1750, count: 6, style: brake, radius: 0.034, weight: 1.45}
+  - {at: 3600, hazard: area}
+  - {at: 4350, note: black, travel: 1500, count: 5, style: return, radius: 0.038, weight: 1.55}
+  - {at: 4900, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 5650, note: gold, travel: 1650, count: 5, offset: -0.5, style: brake, target: invite, radius: 0.034, weight: 1.45}
+  - {at: 6350, note: black, travel: 1450, count: 6, radius: 0.038, weight: 1.55}
+  - {at: 6850, note: black, travel: 1450, count: 5, radius: 0.038, weight: 1.55}
+  - {at: 7250, note: arc, travel: 1300, count: 1, style: straight, target: track, arcHalfAngle: 0.5235987755982988, weight: 1.8, routeDirections: 1, pairCurve: 0}
+  - {at: 8150, note: gold, travel: 1800, count: 5, style: return, radius: 0.034, weight: 1.45}

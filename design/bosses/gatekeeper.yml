@@ -1,0 +1,61 @@
+id: gatekeeper
+name: 솔방울
+description: 연사를 피하고 황금 음표를 받아치세요
+bellType: jingle
+target: 100
+breakThreshold: 3
+breakMultiplier: 1.6
+
+phases:
+  - {mode: mix, opener: pair, pool: [pair, late, brake, echo]}
+  - {mode: mix, opener: cross, pool: [rush, cross, echo, pair]}
+
+accent: '#e8be6a'
+difficulty: 1
+restFactor: 1
+decay: 1.4
+decayPressure: 0.2
+resonanceScale: 0
+tuneScale: 1
+pressureBreak: false
+specials: []
+specialCycle: []
+specialEvery: 0
+policy:
+  signatures:
+  - notes
+  pulse:
+    opening:
+      rays: 3
+      flight: 1350
+      beat: 1350
+      toGold: 1650
+      invite: 2100
+      afterGold: 2000
+    first:
+      rays: 4
+      flight: 1200
+      beat: 950
+      toGold: 1200
+      invite: 1350
+      afterGold: 1450
+    second:
+      rays: 5
+      flight: 1050
+      beat: 750
+      toGold: 900
+      invite: 1050
+      afterGold: 1150
+    burstFlight: 900
+    burstBeat: 400
+cards:
+- 파란별로 한 칸 회복하고 안쪽 공격을 지워요
+- 파워업을 얻으면 잠시 조율이 강해져요
+illustration: gatekeeper
+practice:
+- pair
+- late
+- brake
+- rush
+- cross
+- echo

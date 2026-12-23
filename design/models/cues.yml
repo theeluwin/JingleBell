@@ -1,0 +1,190 @@
+# 개별 패턴에 표시 방법이 명시되지 않았을 때 적용할 전조와 몸짓.
+ribbon_reply:
+  shape: ratchet
+  emblem: paired
+  notes: [[-0.26, 0.375], [-0.11, 0.375], [0.2, 0.425]]
+  motion: double
+  tilt: -0.07
+  pace: 72
+ribbon_bargain:
+  shape: split
+  emblem: bargain
+  notes: [[-0.3, 0.405], [0.11, 0.36], [0.3, 0.405]]
+  motion: lean
+  tilt: 0.14
+  pace: 115
+ribbon_feint:
+  shape: brake
+  emblem: pause
+  notes: [[-0.28, 0.44], [0.18, 0.355]]
+  motion: held
+  tilt: -0.17
+  pace: 95
+holly_waltz:
+  shape: orbit
+  emblem: orbit-one
+  notes: [[-0.31, 0.38], [0.08, 0.43], [0.31, 0.38]]
+  motion: orbit
+  tilt: 0.05
+  pace: 140
+ribbon_shade:
+  shape: veil
+  emblem: ribbon
+  notes: [[-0.23, 0.4], [0.23, 0.4]]
+  motion: fold
+  tilt: 0
+  pace: 130
+chime_exchange:
+  shape: pendulum
+  emblem: exchange
+  notes: [[-0.33, 0.37], [0, 0.43], [0.33, 0.37]]
+  motion: swing
+  tilt: 0
+  pace: 175
+star_fork:
+  shape: fork
+  emblem: fan
+  notes: [[-0.3, 0.43], [0, 0.36], [0.3, 0.43]]
+  motion: fan
+  tilt: -0.05
+  pace: 83
+star_crossing:
+  shape: orbit
+  emblem: orbit-cross
+  notes: [[-0.37, 0.41], [-0.17, 0.35], [0.17, 0.35], [0.37, 0.41]]
+  motion: cross
+  tilt: -0.1
+  pace: 125
+star_counterpoint:
+  shape: shutter
+  emblem: alternating
+  notes: [[-0.36, 0.38], [-0.12, 0.44], [0.12, 0.38], [0.36, 0.44]]
+  motion: alternate
+  tilt: 0
+  pace: 66
+star_choice:
+  shape: split
+  emblem: one-star
+  notes: [[-0.36, 0.4], [0.36, 0.4]]
+  motion: choice
+  tilt: 0.1
+  pace: 170
+brass_return:
+  shape: rally
+  emblem: rally-two
+  notes: [[-0.27, 0.37], [0.27, 0.43]]
+  motion: volley
+  tilt: -0.06
+  pace: 170
+ribbon_volley:
+  shape: rally
+  emblem: rally-two
+  notes: [[-0.27, 0.37], [0.27, 0.43]]
+  motion: volley
+  tilt: 0.1
+  pace: 150
+ribbon_question:
+  shape: hook
+  emblem: question
+  notes: [[-0.32, 0.39], [-0.13, 0.35], [0.29, 0.44]]
+  motion: held
+  tilt: -0.18
+  pace: 88
+ribbon_mirror:
+  shape: cross
+  emblem: mirror
+  notes: [[-0.34, 0.41], [0, 0.35], [0.34, 0.41]]
+  motion: cross
+  tilt: 0
+  pace: 140
+mouse_waltz:
+  shape: orbit
+  emblem: mouse-two
+  notes: [[-0.29, 0.39], [0.29, 0.39]]
+  motion: orbit
+  tilt: 0.08
+  pace: 160
+mouse_shade:
+  shape: veil
+  emblem: ribbon
+  notes: [[-0.27, 0.44], [0.22, 0.35]]
+  motion: fold
+  tilt: -0.1
+  pace: 140
+mouse_relay:
+  shape: pendulum
+  emblem: exchange
+  notes: [[-0.37, 0.37], [-0.13, 0.43], [0.13, 0.37], [0.37, 0.43]]
+  motion: swing
+  tilt: 0
+  pace: 140
+pizza_turn:
+  shape: pizza
+  emblem: pizza-three
+  notes: [[-0.34, 0.43], [0, 0.38], [0.34, 0.43]]
+  motion: fan
+  tilt: -0.12
+  pace: 145
+pizza_cross:
+  shape: pizza
+  emblem: pizza-four
+  notes: [[-0.38, 0.37], [-0.13, 0.43], [0.13, 0.43], [0.38, 0.37]]
+  motion: alternate
+  tilt: 0.08
+  pace: 75
+pizza_screw:
+  shape: spiral
+  emblem: pizza-spiral
+  notes: [[-0.36, 0.34], [-0.12, 0.37], [0.12, 0.41], [0.36, 0.45]]
+  motion: orbit
+  tilt: -0.06
+  pace: 115
+crown_procession:
+  shape: crown
+  emblem: crown-three
+  notes: [[-0.3, 0.4], [0, 0.45], [0.3, 0.4]]
+  motion: crown
+  tilt: 0
+  pace: 200
+crown_audience:
+  shape: rally
+  emblem: rally-four
+  notes: [[-0.39, 0.4], [-0.13, 0.34], [0.13, 0.44], [0.39, 0.37]]
+  motion: volley
+  tilt: -0.13
+  pace: 94
+crown_quadrille:
+  shape: pizza
+  emblem: pizza-crown
+  notes: [[-0.38, 0.42], [-0.13, 0.36], [0.13, 0.36], [0.38, 0.42]]
+  motion: fan
+  tilt: 0.16
+  pace: 105
+crown_carousel:
+  shape: orbit
+  emblem: mouse-four
+  notes: [[-0.39, 0.35], [-0.13, 0.43], [0.13, 0.43], [0.39, 0.35]]
+  motion: cross
+  tilt: 0
+  pace: 128
+crown_horizon:
+  shape: incoming
+  emblem: incoming-three
+  notes: [[-0.32, 0.43], [0, 0.34], [0.32, 0.43]]
+  motion: fall
+  tilt: -0.12
+  pace: 180
+crown_shortcut:
+  shape: rally
+  emblem: rally-two
+  notes: [[-0.36, 0.4], [0.36, 0.4]]
+  motion: volley
+  tilt: 0.1
+  pace: 150
+crown_eclipse:
+  shape: incoming
+  emblem: incoming-four
+  notes: [[-0.39, 0.45], [-0.13, 0.36], [0.13, 0.36], [0.39, 0.45]]
+  motion: fall
+  tilt: 0.15
+  pace: 115
